@@ -2,7 +2,7 @@
 
 Date: 2026-10-15. Status: accepted.
 
-Records the six decisions of the key-learnings design review, confirmed by Khoa on 15 October 2026.
+Records the six decisions of the key-learnings design review, confirmed on 15 October 2026.
 
 ## Context
 

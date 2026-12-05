@@ -9,7 +9,7 @@
 // status, and mayReview, for the member's review. Both ask the same member's
 // gate, so the window cannot mean one thing for a word and another for a review.
 //
-// The rules (Khoa, 2026-10-13, reviewed as Q1-Q16):
+// The rules (decided 2026-10-13, reviewed as Q1-Q16):
 // - each voice writes its own source: member, organiser or transcript;
 // - a transcript fills a pending row and re-reads its own earlier reading, but
 //   never replaces a person's word;
@@ -116,7 +116,7 @@ export function decide(row: RegisterRow, voice: Voice, said: Said, now: Date): D
     if (refusal) return { refuse: refusal };
     // A review exists only on an attended row, and the database refuses to move
     // a reviewed row off attended (training_reviews_attended_only), so the
-    // member's move off attended removes their review first (Khoa, 2026-10-12).
+    // member's move off attended removes their review first (decided 2026-10-12).
     return { write: patch("member"), dropReview: row.reviewed && said.status !== "attended" };
   }
   if (row.training.cancelledAt) return { refuse: NOT_FOUND };
@@ -298,7 +298,7 @@ export async function saveReview(key: RowKey, input: ReviewInputType, now: Date)
   return { ok: true };
 }
 
-/** Removes the member's review inside its window; the row is deleted, as "remove" means gone (Khoa, 2026-10-12). */
+/** Removes the member's review inside its window; the row is deleted, as "remove" means gone (decided 2026-10-12). */
 export async function removeReview(key: RowKey, now: Date): Promise<Result> {
   const found = await readRow(key);
   if (!found) return { ok: false, error: NOT_FOUND };

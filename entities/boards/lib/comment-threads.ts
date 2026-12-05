@@ -2,7 +2,7 @@
 // server action and its tests read the same sentence.
 //
 // ONE level of replies: a reply answers a top-level comment, and a reply is
-// never itself a parent. Khoa's decision of 2026-09-24 — a thread that nests
+// never itself a parent. Decided 2026-09-24 — a thread that nests
 // has to be read as a tree, and a card's activity is read as a story, top to
 // bottom. The database cannot hold this rule (a check constraint cannot see
 // the parent row), so the action reads the parent and asks here.

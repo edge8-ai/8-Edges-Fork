@@ -8,7 +8,7 @@
 // reader's own resolved access. A manager who is not an admin cannot open the
 // admin report page, so today this question is their way to it.
 //
-// It is narrower than the admin page on purpose (Khoa may widen it): a reader
+// It is narrower than the admin page on purpose (the owner may widen it): a reader
 // whose quests.report reach is not everyone may name only a Bounty that is
 // open or closed within the board's own window (RECENT_DAYS), so the "matches
 // several" question back never lists older titles; and when they reach nobody

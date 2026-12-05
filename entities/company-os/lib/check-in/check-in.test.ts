@@ -138,7 +138,7 @@ describe("lineFor", () => {
   });
 
   // U.4: the other reports leave a Waiting card out entirely; the check-in
-  // keeps naming what it is blocked on (Khoa, 2026-10-27).
+  // keeps naming what it is blocked on (decided 2026-10-27).
   it("still names the blockers on a card in Waiting, while leaving the card out of Doing", () => {
     const blocker = { id: "1", body: "client to send the data", assignee_id: null, assignee_name: null, resolved: false, blocked_by: null };
     const line = lineFor(person(), [card({ id: "parked", assignee_id: "p1", laneId: "Waiting", blockers: [blocker] })], LANES, SINCE);

@@ -120,7 +120,7 @@ describe("the reminder the working day before", () => {
     expect(vi.mocked(notify).mock.calls[0][1]).toBe(IN_HOURS);
   });
 
-  it("sends nothing outside working hours, so no held row in the router's queue says who was still out (Khoa, 17 November 2026)", async () => {
+  it("sends nothing outside working hours, so no held row in the router's queue says who was still out (decided 17 November 2026)", async () => {
     mayOpenAsks.add("bao");
     const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
     try {

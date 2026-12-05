@@ -72,7 +72,7 @@ function map(row: BrandProfileRow): BrandProfile {
 }
 
 /**
- * Only our own brand may publish with no click (decision Y.53, Khoa, 25-26 Sep
+ * Only our own brand may publish with no click (decision Y.53, 25-26 Sep
  * 2026): a client brand's writer gets a Publish step, whatever its stored switch
  * says. Since Y.16 that step is a Publish approval its run parks on at ready
  * (lib/writer/publish-approval.ts); before the approvals inbox it was

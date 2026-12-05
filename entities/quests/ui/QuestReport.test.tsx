@@ -4,8 +4,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import type { QuestReport, ReportQuestOption } from "../lib/quest-report";
 
-// The manager report as the Admin view draws it (QS.3; ADR 0020), as Khoa
-// approved its prototype on 2026-10-27, rendered as the server renders it from
+// The manager report as the Admin view draws it (QS.3; ADR 0020), as its
+// prototype was approved 2026-10-27, rendered as the server renders it from
 // a report already shaped. What is checked here is the drawing: the quest
 // picker and no person picker, the Bounty's facts, a pill per head, the empty
 // states, the footnote and the glossary's words.

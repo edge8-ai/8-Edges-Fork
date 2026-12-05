@@ -77,7 +77,7 @@ describe("a blocker handed to someone", () => {
   });
 });
 
-// Khoa, 2026-10-19: a client contact tag stays attribution, never access.
+// Decided 2026-10-19: a client contact tag stays attribution, never access.
 describe("who a blocker tag brings onto the board", () => {
   it("leaves a client contact off the board, and still tells the inbox", async () => {
     resetFake();

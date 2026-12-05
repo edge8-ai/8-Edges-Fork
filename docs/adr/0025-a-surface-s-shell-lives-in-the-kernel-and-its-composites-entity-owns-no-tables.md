@@ -1,6 +1,6 @@
 # ADR 0025 — A surface's shell lives in the kernel; the entity that holds its composite pages is marked `kind: "surface"` and owns no tables
 
-Date: 2026-10-28, revised 2026-10-29. Status: proposed. Khoa decided its open questions on
+Date: 2026-10-28, revised 2026-10-29. Status: proposed. Its open questions were decided on
 2026-10-29, and two contradictions found while preparing them are corrected (see "Decided").
 
 This ADR completes ADR 0002 (surfaces are kernel shells that render entity contributions)
@@ -177,7 +177,7 @@ its first twenty lines import eleven entity doors
 
 ## Decided
 
-Khoa decided on 2026-10-29:
+Decided on 2026-10-29:
 
 1. **Only `team` carries `kind: "surface"`.** This corrects the first draft, which also flagged
    `company-os`. That broke rule 2, because crm and portal require it. Portal stays an ordinary

@@ -214,7 +214,7 @@ describe("validateDeclarations", () => {
     expect(validate(tree).join(" ")).toMatch(/my-week\/page names "contacts\.read", which belongs to contacts/);
   });
 
-  // ADR 0025 (Khoa, 2026-11-01): a screen that moved to the owner of its
+  // ADR 0025 (decided 2026-11-01): a screen that moved to the owner of its
   // tables keeps naming its former entity's atom, through a listed exception.
   describe("carried atoms", () => {
     const carriedTree = (entries) => {

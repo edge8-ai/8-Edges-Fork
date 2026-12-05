@@ -5,7 +5,7 @@
 // teammates see is the editor: the hometown, education, hobbies and photo
 // change in place on it, so what someone edits is exactly what is shown. Their
 // contact, payroll, ID and address are a second editor, DetailsEditor, which
-// the page puts under its own My details tab. On 28 Oct Khoa found his bank,
+// the page puts under its own My details tab. On 28 Oct a review found a member's bank,
 // tax and ID numbers under the tab called Postcard: the two never share a tab
 // again.
 //

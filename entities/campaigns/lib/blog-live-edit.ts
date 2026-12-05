@@ -4,7 +4,7 @@ import { getBrandProfile } from "./brand-profiles";
 import { blogVersion, CAMPAIGN_PUBLISH, postVersions, type BlogVersionParts } from "./blog-version";
 
 // A live post on a campaign that publishes on approval keeps the version it was
-// published in (Y.91, Khoa's decision of 9 Oct 2026). The public page renders
+// published in (Y.91, decided 9 Oct 2026). The public page renders
 // the row as stored, so an edit to a live post's title, body (its Markdown or
 // its HTML), SEO plan, hero image or date would be on the site the moment it
 // saved, in a version nobody approved, and "an edited draft needs a new

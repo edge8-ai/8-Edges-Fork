@@ -90,7 +90,7 @@
   /* Growth (K.29, recoloured K.40): the one hue for what the member is building
      on My Coach — the ladder, the goal fill, the lit FAST checks, the heatmap,
      the ring and the plant. Shades of the brand mint, so the page stays inside
-     the site's palette (Khoa, 2026-09-17); never reused for warn or err. */
+     the site's palette (decided 2026-09-17); never reused for warn or err. */
   --color-growth: #2EDBBB;     --color-growth-soft: #E6FBF5; --color-growth-deep: #0E7C68; --color-growth-line: #BFF1E4;
   /* Mint laid over the dark chrome (ID.2, /team/ideas): a tinted chip and its
      edge on the hero's dark ground, where --color-growth-soft would glare. */

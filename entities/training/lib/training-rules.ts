@@ -56,7 +56,7 @@ export type MyReview = ReviewInputType;
  * an unanswered training leaves the tray then too, so it never piles up). A
  * training the member logged themselves after it ended counts from the moment
  * they logged it instead, so logging last week's conference still leaves a week
- * to review it (Khoa, 2026-10-12).
+ * to review it (decided 2026-10-12).
  */
 export const WORD_WINDOW_DAYS = 7;
 const WINDOW_MS = WORD_WINDOW_DAYS * 24 * 60 * 60_000;

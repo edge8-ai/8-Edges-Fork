@@ -14,7 +14,7 @@
 // still owe the second. A Bounty is required when its Giver was a manager or an
 // admin when they summoned it, and optional otherwise.
 //
-// The rules, from the design review, the approved prototype and Khoa's 20 October
+// The rules, from the design review, the approved prototype and the 20 October
 // changes:
 //
 //   Optional Bounty                          Required Bounty
@@ -32,7 +32,7 @@
 //   Any ──(quest withdrawn)──▶ Standing kept; nobody becomes Missed
 //
 //   The dotted moves are no longer moves. Accept went with AK.11 and hand back
-//   with AK.12 (Khoa, 17 November 2026): the Asks page offered neither, and
+//   with AK.12 (decided 17 November 2026): the Asks page offered neither, and
 //   their actions went before them. An optional Bounty's Accepted and Handed
 //   back rows are the ones the retired Quests page wrote, and the rules below
 //   still hold them.
@@ -42,7 +42,7 @@
 //   recorded as late, and lifts a Missed. It counts in full.
 // - No ask can be declined. A required Bounty never could: it is a task, and a
 //   head still out when it closes is Missed, which the person and their
-//   managers see (ADR 0020; Khoa, 20 October and again 17 November 2026). An
+//   managers see (ADR 0020; decided 20 October and again 17 November 2026). An
 //   optional one cannot since AK.12, and the Asks page offers no decline at all
 //   (ADR 0036).
 // - Closing early is the Giver's and closes every open head the way the due
@@ -177,7 +177,7 @@ const NO_MOVES: OpenMoves = { turnIn: false };
  * - A Turn-in is open on every row not already turned in, on a closed head as
  *   on an open one, and on a closed quest: after the close it is late and
  *   counts in full. That includes a person the Quests page left Handed back
- *   (Khoa, 15 November 2026): they may still turn in once the head has closed,
+ *   (decided 15 November 2026): they may still turn in once the head has closed,
  *   like anyone still out.
  *
  * The head and the time no longer matter: the move that closed with the head,

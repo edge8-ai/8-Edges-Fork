@@ -15,7 +15,7 @@
 // not grow, so a row of faces keeps its rhythm and the frame overflows the box.
 // A layout with room for the frame's full extent makes that room itself.
 //
-// The game style rule (Khoa, 2026-10-21): the viewer's switch governs every
+// The game style rule (decided 2026-10-21): the viewer's switch governs every
 // frame. Avatar never decides whether one shows. The caller passes `border`
 // already decided, and passes null when the viewer's game style is off, when the
 // person wears nothing, and anywhere off the team surface (LD.4 wires this).

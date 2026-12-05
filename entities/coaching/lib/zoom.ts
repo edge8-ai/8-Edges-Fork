@@ -5,7 +5,7 @@
 // (docs/plans/2026-08-27-zoom-coaching-ingestion.md).
 //
 // Credentials come from the environment only. The script fell back to
-// ~/.claude/.env, which a Vercel function does not have; here an unset
+// a local env file, which a Vercel function does not have; here an unset
 // variable means the ingest is off, and the cron says so in its result.
 import { optionalEnv } from "@/kernel/config/env";
 

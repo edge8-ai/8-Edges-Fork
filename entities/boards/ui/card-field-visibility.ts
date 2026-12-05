@@ -2,7 +2,7 @@
 //
 // The drawer used to draw every planning control on every card: sprint, epic,
 // roadmap item, internal, PR, build summary, blockers, snooze, repeat and
-// "needs a hand". Khoa's read was that it was good but exposed too much, and
+// "needs a hand". The owner's read was that it was good but exposed too much, and
 // the 60-day usage agreed: of 764 cards people made, 0 were snoozed, 0 repeat
 // and 0 asked for a hand, and 1% had a blocker. So a field is drawn when it
 // holds something, or when the person has just asked for it; everything else

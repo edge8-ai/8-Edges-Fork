@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { calls, fakeSupabase, resetFake, script } from "@/kernel/data/testing/fake-company-os";
 
-// Y.91, Khoa's decision of 9 Oct 2026: a post live on a campaign that
+// Y.91, decided 9 Oct 2026: a post live on a campaign that
 // publishes on approval keeps the version it was published in. Its title,
 // copy, SEO plan, hero image and date are refused, whoever edits them, until
 // it is unpublished; the refusal names the way out (unpublish, edit, Ask for

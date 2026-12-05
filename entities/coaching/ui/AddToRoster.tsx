@@ -24,7 +24,7 @@ export function AddToRoster({ candidates }: { candidates: RosterCandidate[] }) {
     startTransition(async () => {
       // No date here on purpose: a day the coach types at add time is not a 1-1
       // the member agreed to, and two such rows read as "First 1-1 on 30 Sep"
-      // for a fortnight nobody had picked (Khoa, 2026-09-17). The first date is
+      // for a fortnight nobody had picked (decided 2026-09-17). The first date is
       // proposed from the row and answered by the member (K.32).
       const res = await addToRoster(teamMemberId);
       if (!res.ok) {

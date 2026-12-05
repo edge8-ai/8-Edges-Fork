@@ -7,7 +7,7 @@
 // have two different domains, and nothing here is ever matched by name: a row
 // is a (board, epic) pair and it always names its board.
 //
-// The figures were re-cut before this was built (Khoa, 2026-09-20: more data is
+// The figures were re-cut before this was built (decided 2026-09-20: more data is
 // not better, and a figure nobody acts on is noise). The original spec was 23
 // domains times open / done / open HT / done HT with a column per board —
 // several hundred integers, which is the thing the epics page rebuild exists to

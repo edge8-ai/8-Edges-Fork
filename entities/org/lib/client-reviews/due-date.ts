@@ -25,7 +25,7 @@ export function isPastDueDate(value: string, today: string = saigonToday()): boo
 /**
  * Today in the client's calendar, for the member's update window (CR.6). The
  * members work the client's hours, so the due day ends at midnight where the
- * client is (Khoa, 2026-11-19). A client with no time zone set falls back to
+ * client is (decided 2026-11-19). A client with no time zone set falls back to
  * Saigon, which is what the cycle page says while it is unset.
  */
 export function clientToday(timeZone: string | null | undefined, now: Date = new Date()): string {

@@ -40,7 +40,7 @@ const VIEW_ICON: Record<ViewId, IconName> = { board: "columns", list: "rows", ca
 // (WorkboardViewMenu) and have stayed there; that is what freed the line.
 //
 // The FILTERS came back. W.103.5 folded them into one button at every width,
-// and Khoa used it and disagreed: a button's count says what you have narrowed
+// and the owner used it and disagreed: a button's count says what you have narrowed
 // by, and says nothing about which questions this board can answer, so a filter
 // you have never opened is one you do not know exists. They are named pickers
 // on the line again above 1400px and the button below it (WorkboardFilterPanel).

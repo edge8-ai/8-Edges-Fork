@@ -146,7 +146,7 @@ export function matchesPersonQuery(name: string, query: string): boolean {
 // (`greetingName({ display_name: name }, name)`) still greet by the nickname.
 // Past that a greeting uses the caller's own word ("Hi there,"), never a full
 // name or an email: full_name's first word is a family name for Vietnamese-
-// order rows ("Hi Nguyễn,"), and "Hi john@x.com," is no greeting (Khoa,
+// order rows ("Hi Nguyễn,"), and "Hi john@x.com," is no greeting (decided
 // 2026-09-23). The word is required, so the kernel never chooses copy: "there"
 // for an English salutation, null where the template supplies its own.
 export function greetingName<P extends string | null>(

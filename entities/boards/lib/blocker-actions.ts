@@ -6,7 +6,7 @@
 // title, the person it is tagged to (a team member or client contact) is the
 // assignee, and "resolved" is the done status. It works exactly like a subtask.
 // A client contact tag is attribution, not access, so a contact never becomes a
-// board member. A teammate tagged does (TH.8.3, Khoa 2026-10-19), as one
+// board member. A teammate tagged does (TH.8.3, 2026-10-19), as one
 // @mentioned does (W.143): the inbox tells them and links the card, and a link
 // to a board they cannot open is no way to the blocker. Each action's first
 // statement is `boardMutation`, so it is gated

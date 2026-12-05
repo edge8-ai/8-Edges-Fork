@@ -129,7 +129,7 @@ describe("greetingName — the name to address someone by", () => {
 
   it("never greets by a full name or an email: past the given name it is the caller's word", () => {
     // full_name's first word is a family name for Vietnamese-order rows, and
-    // "Hi john@x.com," is no greeting (Khoa, 2026-09-23).
+    // "Hi john@x.com," is no greeting (decided 2026-09-23).
     expect(greetingName({ full_name: "Nguyễn Văn Hiếu", email: "hieu@example.com" }, "there")).toBe("there");
     expect(greetingName({ email: "hieu@example.com" }, null)).toBeNull();
     expect(greetingName({}, "there")).toBe("there");

@@ -38,7 +38,7 @@ export const permissions: EntityPermissions = {
   // holders above and in each entity disagree. Super Admin holds Admin's atoms
   // through Admin, which every Super Admin also holds, so it lists only its own.
   // On top of this list, a Super Admin holds every other installed atom but the
-  // money duties (withSuperAdminEverything in ./access.ts, Khoa 2026-10-29): the
+  // money duties (withSuperAdminEverything in ./access.ts, 2026-10-29): the
   // list is what Settings, Access shows the role carrying, not all it reaches.
   roles: {
     "admin": {

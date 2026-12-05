@@ -8,7 +8,7 @@
 //
 // The ground is still: no scene art, no backdrop blur and no motion, and every
 // block has its size before its data arrives. LD.6's hero drew an SVG scene
-// under blurred buttons and moved its plaque at phone width; Khoa found it
+// under blurred buttons and moved its plaque at phone width; a review found it
 // laggy and jumpy on 28 Oct.
 //
 // Every choice saves as it is made and shows at once: the Title, the stats and

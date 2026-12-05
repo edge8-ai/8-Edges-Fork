@@ -1,4 +1,4 @@
-// Pages in the global search (SR.2.3, prototype approved by Khoa on 2026-10-17:
+// Pages in the global search (SR.2.3, prototype approved 2026-10-17:
 // https://claude.ai/artifact/CsTNGcjhg3oqFKW6dKHk3H). Typing a page's name
 // offers the page itself, above the records: "time off" finds Time Off History,
 // Requests and Policies, not only cards that mention time off.

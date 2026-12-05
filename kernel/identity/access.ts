@@ -74,7 +74,7 @@ export function kernelRoles(f: AccessFacts): RoleHolding[] {
  * The money duties a Super Admin never holds by rank: checking, approving and
  * paying reimbursement claims, and deciding your own. They follow their roles
  * (Finance, the approver, the payer, the employer) so one person cannot move a
- * claim from submission to payment alone (Dave, 2026-10-07; kept by Khoa,
+ * claim from submission to payment alone (Dave, 2026-10-07; kept
  * 2026-10-29). Equipment purchases are the same kind of duty: only the
  * equipment approver decides, and only the accountant and the approver buy
  * (Dave, 2026-11-28). A Super Admin granted one of those roles holds its duty as anyone does.
@@ -89,7 +89,7 @@ export const NOT_BY_RANK: ReadonlySet<string> = new Set([
 ]);
 
 /**
- * A Super Admin may act as anything (Khoa, 2026-10-29): every installed atom
+ * A Super Admin may act as anything (decided 2026-10-29): every installed atom
  * but the money duties, at every reach, so a new entity's pages open to them
  * without its atoms being added to a bundle. Only `installed` atoms count, so a
  * permission no area declares is still refused. Everyone else keeps exactly

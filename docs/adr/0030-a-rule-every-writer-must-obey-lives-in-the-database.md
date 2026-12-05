@@ -1,6 +1,6 @@
 # ADR 0030 — A rule every writer must obey lives in the database; its effects stay in the App
 
-Date: 2026-10-28, revised 2026-10-29. Status: proposed. Khoa decided who owns consent on
+Date: 2026-10-28, revised 2026-10-29. Status: proposed. Who owns consent was decided on
 2026-10-29 (see "Decided").
 
 This ADR generalises ADR 0011 (a deal's stage decides its status in the database). ADR 0011
@@ -138,7 +138,7 @@ insert into each table in a rolled-back transaction (CLAUDE.md, Database changes
 
 ## Decided
 
-Khoa decided on 2026-10-29 that **the kernel's identity package owns consent.**
+It was decided on 2026-10-29 that **the kernel's identity package owns consent.**
 
 - Both axes stay on `people`.
 - One named command in `kernel/identity` is their only writer. It takes the person, the axis,

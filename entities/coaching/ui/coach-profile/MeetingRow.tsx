@@ -45,7 +45,7 @@ export function MeetingRow({
 }) {
   // A missed booking opens with the row: the prompt is the thing to answer,
   // and a question nobody sees is not a prompt (K.36).
-  const [open, setOpen] = useState(true); // nothing auto-collapses (Khoa, 2026-10-07)
+  const [open, setOpen] = useState(true); // nothing auto-collapses (decided 2026-10-07)
   const [transcript, setTranscript] = useState("");
   const [minutesUrl, setMinutesUrl] = useState("");
 

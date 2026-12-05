@@ -112,7 +112,7 @@ export type FilterVocabulary = {
   attention: AttentionId[];
   /**
    * Whose cards the board opens on when the URL names no assignee (W.166):
-   * the signed-in person on the Workboard pages, nobody elsewhere. Khoa,
+   * the signed-in person on the Workboard pages, nobody elsewhere. Decided
    * 2026-10-05: "Filter should always default to the logged-in user". Absent
    * means no default, which is every surface that does not ask for one.
    */

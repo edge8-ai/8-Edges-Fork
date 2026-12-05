@@ -156,7 +156,7 @@ describe("reviewing on My Training (TR.3)", () => {
     expect(writes("training_reviews", "upsert")).toEqual([]);
   });
 
-  it("counts a training the member logged late from when they logged it (Khoa, 2026-10-12)", async () => {
+  it("counts a training the member logged late from when they logged it (decided 2026-10-12)", async () => {
     script("training_attendance", { data: [{ id: "a1", person_id: "me", source: "member", reviews: [], status: "attended", training: { ...CLOSED, self_logged: true, created_at: new Date(Date.now() - 3_600_000).toISOString() } }] });
     script("training_reviews", { data: null });
     const { reviewMyTraining } = await import("./actions");

@@ -36,7 +36,7 @@ export function profileCoachedBy(coachTeamMemberId: string, teamMemberId: string
  * Whether `coachTeamMemberId` owns `teamMemberId`'s coaching profile: the coach
  * a performance review is shown to (org's getReviewDetail). The review page and
  * action hand this in, because coaching requires org and org may not import
- * coaching (ADR 0025; Khoa, 2026-11-01). A failed read raises rather than
+ * coaching (ADR 0025; decided 2026-11-01). A failed read raises rather than
  * answering "not the coach", so a broken lookup never reads as a refusal that
  * looks deliberate, and never as a grant.
  */

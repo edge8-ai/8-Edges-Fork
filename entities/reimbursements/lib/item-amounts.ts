@@ -1,5 +1,5 @@
 // The amounts of a receipt, the one thing its owner types once its files are
-// read (RB.26, Khoa 2026-11-06: "the only thing they can change is the
+// read (RB.26, 2026-11-06: "the only thing they can change is the
 // numbers"). Seller, date and category come from the files; the owner
 // corrects the amount on the receipt, in its currency, and what was paid to
 // them in dong. A receipt carrying its bank deduction is paid what the bank

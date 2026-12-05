@@ -1,4 +1,4 @@
-// How often the goal's number moved this quarter (K.42). Khoa's decision of
+// How often the goal's number moved this quarter (K.42). The decision of
 // 2026-09-17 was to reuse the kernel audit trail rather than add a history
 // table: every bump writes one `audit_log` row against the goal, so the count
 // is a filter over those rows and nothing new lives in the schema.

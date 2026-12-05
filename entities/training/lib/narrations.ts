@@ -1,5 +1,5 @@
 // The weekly programme narration (TR.9, spec stories 52 and 53; scope A,
-// chosen by Khoa on 2026-11-03). Every Monday the routine reads the programme
+// chosen on 2026-11-03). Every Monday the routine reads the programme
 // as each viewer sees it, from the same register rows, and keeps a short story
 // for each slice the viewer is shown, for that viewer only. Identical figures
 // are written once and shared, so a slice two admins both see costs one call.

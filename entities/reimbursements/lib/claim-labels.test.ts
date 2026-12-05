@@ -36,7 +36,7 @@ describe("describeClaimEvent", () => {
   });
 });
 
-// RB.19 (Khoa and Mai): the history shows the milestones and nothing else:
+// RB.19: the history shows the milestones and nothing else:
 // Submitted, Sent back / Rejected, Resubmitted, Approved, Paid, and a check
 // only when it carries the checker's note (no Checked phase, Dave 2026-10-12). The
 // draft's start, a withdrawal and the payment run's comings and goings stay

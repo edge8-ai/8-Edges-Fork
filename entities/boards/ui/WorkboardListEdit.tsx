@@ -13,8 +13,8 @@ import { isOpen } from "@/entities/boards/lib/card-stage";
  * The board learned this in W.93: a fact is read a hundred times for every
  * time it is changed, so the resting state is the fact itself and the control
  * appears for the one field somebody clicked. The List had gone the other way
- * — five `<select>`s and a date input on every row — and Khoa, setting it
- * beside ClickUp on 2026-09-22, called it funky: a table of facts dressed as a
+ * — five `<select>`s and a date input on every row — and set
+ * beside ClickUp on 2026-09-22, it read as funky: a table of facts dressed as a
  * page of forms, with "dd/mm/yyyy" printed wherever a card had no due date.
  *
  * This is the generic half of that pattern. The board's own two fields keep

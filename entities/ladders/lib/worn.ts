@@ -87,7 +87,7 @@ async function wornFrom(store: Store, ids: readonly string[], display: DisplayRo
  * What the kernel's faces seam asks (LD.4, kernel/shell/faces.ts): each
  * person's worn tiers as this viewer may see them. With the viewer's game
  * style off, nothing: every face they see is plain, whatever its wearer chose
- * (Khoa, 2026-10-21). The viewer's own choice is read in the same query as
+ * (decided 2026-10-21). The viewer's own choice is read in the same query as
  * the wearers', so a page pays one read of the display rows, not two.
  */
 export async function wornTiersSeenBy(ids: readonly string[], viewer: { personId: string }, store: Store = liveStore): Promise<Map<string, WornTiers>> {

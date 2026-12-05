@@ -49,7 +49,7 @@ type KindSpec = {
 /**
  * Every kind of notice the router sends, and whether it goes at once or in the
  * morning digest. Org-level configuration: there is no per-person setting,
- * which would be a design change for Khoa to approve first. A kind's urgency
+ * which would be a design change for the owner to approve first. A kind's urgency
  * is its default; a caller may raise one notice to urgent.
  */
 export const NOTICE_KINDS = {

@@ -1,6 +1,6 @@
 // What a file is, as its owner says (RB.26.6). The receipt reader files each
 // dropped file as a receipt, a red invoice or a bank deduction, and that read
-// is a default, never the last word (Khoa, 2026-11-06: "defaulting is ok, but
+// is a default, never the last word (decided 2026-11-06: "defaulting is ok, but
 // not allowing human override is dumb, human can always change"). In Edit each
 // file's kind is a picker set to the AI's read; saving a different kind refiles
 // the file, and its row follows the rules every row follows: a bank deduction

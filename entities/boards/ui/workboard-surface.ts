@@ -34,7 +34,7 @@ export function surfaceOf(pathname: string | null): Surface {
 // come back as a Timeline.
 //
 // CALENDAR is on for /admin and /team and off for /portal, which is the rule
-// both of its predecessors carried (Khoa, 2026-09-17): it is a month of
+// both of its predecessors carried (decided 2026-09-17): it is a month of
 // INTERNAL due dates, and a client does not need those. So the portal has the
 // board and the list.
 const VIEWS_BY_SURFACE: Record<Surface, ViewId[]> = {

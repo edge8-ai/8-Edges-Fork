@@ -2,7 +2,7 @@
 
 Date: 2026-10-11. Status: accepted.
 
-Records decision Q1 of the training-tracking design review (W.123, 6 October 2026), confirmed by Khoa
+Records decision Q1 of the training-tracking design review (W.123, 6 October 2026), confirmed
 on 11 October 2026 when the feature was placed in the Talent office. The plan first called this
 ADR-0012; that number was taken in the repo before the plan was committed, so it is filed here.
 
@@ -18,7 +18,7 @@ other pages are made of: Probation and Reviews are about one person. On 11 Octob
 moved into that office, at Talent › People › Training, which is exactly where a per-person
 training page would look natural.
 
-Three standing rules weigh against it. On 13 September Khoa ruled that metrics describe the work
+Three standing rules weigh against it. On 13 September it was ruled that metrics describe the work
 or its outcome, never a person, and nothing is sliced by person. On 18 September growth was made
 self-reported. And a review that is read against its author stops being honest: once a member
 learns that two stars on a scrim count against them, every scrim gets four.
@@ -54,7 +54,7 @@ counted only inside the programme read, under the same three-person minimum.
 
 ## What would reopen it
 
-A decision by Khoa that training attendance is a condition of employment for some role, with
+An owner's decision that training attendance is a condition of employment for some role, with
 the people in that role told so in advance. That would be a separate, attributed record with its
 own consent, not a relaxation of this read.
 
@@ -78,8 +78,8 @@ row about them with its source.
 
 **Seats by a fire.** A Raid's Training session (a taught session a person lit from three hands,
 quests spec v10) shows on the Quests page who has **a seat**: the faces of the people on its
-register who took a seat themselves and were not taken off, up to five, and their count. Khoa
-approved that card on the version 10 prototype (2026-10-21). It is a sign-up list, not an
+register who took a seat themselves and were not taken off, up to five, and their count. That
+card was approved on the version 10 prototype (2026-10-21). It is a sign-up list, not an
 attendance record: the seat is read from the register row's presence alone, never from the
 person's word on going, so a face stays by the fire whatever the person later answers, and
 nothing on Quests shows who did not come or who skipped. The person's own word, the review and

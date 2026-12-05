@@ -3,7 +3,7 @@
 # is what stops a hardcoded /workflows/private path at the keyboard instead of
 # at the fork mirror. Only staged .ts/.tsx/.mjs files, so it takes seconds.
 set -e
-# Khoa's security rail first: refuse one person's local or agent state before
+# Personal-state rail first: refuse one person's local or agent state before
 # lint even runs, because a leak is worse than a lint error and cheaper to check.
 bash scripts/check-personal-state.sh commit
 # .github/ is left to the fork build that compiles its overlay stubs.

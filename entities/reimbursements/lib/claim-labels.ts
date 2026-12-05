@@ -129,7 +129,7 @@ export function describeClaimEvent(e: { from: ClaimStatus | null; to: ClaimStatu
 }
 
 /**
- * The moves a claim's history card draws (RB.19, Khoa and Mai): Submitted or
+ * The moves a claim's history card draws (RB.19): Submitted or
  * Resubmitted, Sent back, Rejected, Approved, Paid. A check is not a phase
  * (Dave, 2026-10-12), so it shows only when the checker left a note. The draft's start,
  * a withdrawal, entering a payment run and a returned payment stay in the

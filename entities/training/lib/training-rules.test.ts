@@ -103,7 +103,7 @@ describe("the seven-day window (TR.3)", () => {
   });
 });
 
-describe("where a training's window starts (TR.3, Khoa 2026-10-12)", () => {
+describe("where a training's window starts (TR.3, 2026-10-12)", () => {
   it("is the training's end for one an organiser scheduled", () => {
     expect(windowStart({ endsAt: "2026-10-01T10:00:00Z", selfLogged: false, loggedAt: "2026-10-09T00:00:00Z" })).toBe("2026-10-01T10:00:00Z");
   });

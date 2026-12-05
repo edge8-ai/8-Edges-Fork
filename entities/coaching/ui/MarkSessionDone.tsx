@@ -21,7 +21,7 @@ import { SessionRecording } from "./SessionRecording";
 //   2. a note for the employee and a private one for the coach;
 //   3. next steps for either of them.
 // The employee is then asked for their own FAST goal update or reflection;
-// the coach never writes it for them (self-reported growth, Khoa's rule).
+// the coach never writes it for them (self-reported growth, by rule).
 export function MarkSessionDone({
   profileId,
   name,

@@ -25,7 +25,7 @@ type OpenCard = Pick<WorkboardCard, "status" | "sprint_id" | "priority" | "creat
  * the next fortnight first, soonest first, then the rest in the order it
  * arrived. It is the board's own rule, not a copy of it, so the two cannot
  * drift. Nothing is dropped: the section used to fold away behind Show (W.18)
- * and Khoa ruled out folds on every Workboard surface; the largest live
+ * and folds were ruled out on every Workboard surface; the largest live
  * backlog was 22 cards when that was decided.
  */
 export function splitNotDone<T extends OpenCard>(open: T[], pb: PlanningBoard, today: string): { carried: T[]; backlog: T[] } {

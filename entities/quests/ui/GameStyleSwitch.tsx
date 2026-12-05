@@ -1,6 +1,6 @@
 "use client";
 
-// The game style switch in the Quests page head (QS.11; Khoa, 2026-10-21).
+// The game style switch in the Quests page head (QS.11; decided 2026-10-21).
 // Each person turns the game style on or off for themselves; nobody else's
 // page changes. It flips at once and saves behind; if the save fails it flips
 // back and says so, because a switch that shows a state it did not keep would

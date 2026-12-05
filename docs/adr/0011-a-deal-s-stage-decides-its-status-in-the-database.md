@@ -22,7 +22,7 @@ close so far had gone through the board: there had been no rejected handoff. The
 elsewhere: a move to Lost on 21 September has no stage-log row and no audit row, matching
 the skill's SQL, and about twelve people's lead disagreed with their deals.
 
-For card estimates Khoa chose an app module plus a guard query over a trigger, with the rule
+For card estimates the choice was an app module plus a guard query over a trigger, with the rule
 that a trigger card needs the guard to return a row first (A.29.2). Here the evidence
 already exists, and the writers that bypass the app are not accidents but standing tools.
 

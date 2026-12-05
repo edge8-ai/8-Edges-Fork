@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Status: accepted.
 
-Records decision Y.81, taken by Khoa on 7 October 2026 with the other five decisions of the
+Records decision Y.81, taken on 7 October 2026 with the other five decisions of the
 Automation Plan's Part G (G9: "yes to all six"), and built as card Y.12. The plan card that
 preceded it (Y.12 as first written) was a spike of Vercel Workflow, so a future reader who
 finds Workflow GA and well supported will otherwise re-propose it without the reasons it lost.

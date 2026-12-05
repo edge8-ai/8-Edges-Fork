@@ -3,7 +3,7 @@ import { hasJoined, hasJoinedDeduction, isLoneDeduction, joinRefusal, joinTarget
 
 // RB.26: a bank deduction or a red invoice dropped as its own file lands as
 // its own row, and the owner joins it to the receipt it belongs to. Nothing
-// joins by itself (Khoa, 2026-11-06: "auto join is annoying").
+// joins by itself (decided 2026-11-06: "auto join is annoying").
 
 const receipt = { kind: "receipt", replacedAt: null };
 const deduction = { kind: "bank_deduction", replacedAt: null };

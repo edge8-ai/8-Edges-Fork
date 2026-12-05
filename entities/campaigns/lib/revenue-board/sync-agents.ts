@@ -18,7 +18,7 @@ import {
 } from "./rules";
 import { SYNC_ACTOR, SYNC_LABEL } from "./sync-days";
 
-// A card per campaign on the Revenue board (Khoa, 2026-10-30): made within the
+// A card per campaign on the Revenue board (decided 2026-10-30): made within the
 // hour a campaign is created, titled with the campaign's name, due on its
 // publish date (starts_on, the day its blog and first post go out), and opening
 // with the campaign's details. It is marked as agent work (metadata.source =

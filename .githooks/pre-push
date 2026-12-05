@@ -33,7 +33,7 @@ set -e
 # need the refs — the security rail below and the scope decision — so stdin
 # is read once here and handed to each.
 refs="$(cat)"
-# Khoa's security rail: nothing but main may ever be pushed to the public fork
+# Personal-state rail: nothing but main may ever be pushed to the public fork
 # by hand.
 printf '%s\n' "$refs" | bash scripts/check-personal-state.sh push "${2:-}"
 changed="$(mktemp)"

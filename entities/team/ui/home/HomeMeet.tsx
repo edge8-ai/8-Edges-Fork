@@ -1,6 +1,6 @@
 "use client";
 // Meet someone (TH.1.2): a random few teammates, one of them in the spotlight,
-// and a dice that deals a new hand. "So everyone knows everyone" (Khoa,
+// and a dice that deals a new hand. "So everyone knows everyone" (decided
 // 2026-10-09): the whole company, shuffled on every visit by the server and on
 // every roll here, never ranked, never by tenure or alphabet.
 import Link from "next/link";

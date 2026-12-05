@@ -177,7 +177,7 @@ describe("adding and withdrawing", () => {
     expect(recordAudit).toHaveBeenCalledWith(expect.objectContaining({ actor: BY.email, context: expect.objectContaining({ action: "client_review.member_withdrawn", teamMemberId: ANA }) }));
   });
 
-  it("then tells their client manager's link, which is cancelled once it covers nobody left (Khoa's ruling 4)", async () => {
+  it("then tells their client manager's link, which is cancelled once it covers nobody left (ruling 4)", async () => {
     memberWithdrawn.mockClear();
     let withdrawnFirst = false;
     memberWithdrawn.mockImplementationOnce(async () => {

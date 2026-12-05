@@ -85,7 +85,7 @@ export function WorkboardListRow({
   return (
     <tr>
       {/* The title is the one thing in ink, one line wide, with the full text
-          one hover away — Khoa found titles wrapped to three lines in a narrow
+          one hover away — a review found titles wrapped to three lines in a narrow
           column, which is what made the table hard to scan. */}
       <td className="wb-list-cell-title">
         <CardEdge epic={epic} board={board} showBoard={!single} />

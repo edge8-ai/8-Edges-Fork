@@ -94,7 +94,7 @@ disagreed on paging (S10, BUG-14). Both spellings use the literal `"done"`. Boar
 
 ## Decided
 
-On 2026-10-29 Khoa confirmed that **a self-logged session is never a held fire.** That is
+On 2026-10-29 it was confirmed that **a self-logged session is never a held fire.** That is
 already the rule on main: `isHeld` refuses it (`evolve-model.ts:40`), and a test plants a
 self-logged session with a second attendee and expects a refusal (`evolve-model.test.ts:39`).
 That test matters because the case cannot arise today. A Raid's session is made only by

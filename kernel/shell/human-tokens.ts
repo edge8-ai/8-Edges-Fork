@@ -2,7 +2,7 @@
 // Tracker may know of a company's human-token accounting, and the shape of the
 // reads htt provides through the slot.
 //
-// Human Tokens are Edge8's overlay (Khoa, 2026-10-29, ADR 0031 "Decided"), and
+// Human Tokens are Edge8's overlay (2026-10-29, ADR 0031 "Decided"), and
 // htt, which keeps them, is internal: the public fork has no htt. So the
 // accounting lives in htt (entities/htt/lib/hub-tokens.ts), a page takes it
 // through htt's slot (entities/htt/slots.ts), and in a deployment without htt

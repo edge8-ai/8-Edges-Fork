@@ -1,5 +1,5 @@
-// The manager report as the Team view draws it (QS.3b; ADR 0020), as Khoa
-// approved its prototype on 2026-10-28: the same report as the Admin view's
+// The manager report as the Team view draws it (QS.3b; ADR 0020), as its
+// prototype was approved 2026-10-28: the same report as the Admin view's
 // (QuestReport.tsx), opened from the Team sidebar under Quests so a manager who
 // is not an admin can reach it. The read, the reach and the words are shared;
 // only the drawing is the Team view's. That means a face beside each name and

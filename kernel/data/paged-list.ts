@@ -4,7 +4,7 @@ import type { companyOsUntyped } from "@/kernel/data/supabase";
 // paginates at the DB (count: exact + range) so large tables (462 people, 285
 // applications) never ship in full to the client.
 //
-// It names no table (ADR 0025, ADR 0029; Khoa, 2026-11-01). The owner of the
+// It names no table (ADR 0025, ADR 0029; decided 2026-11-01). The owner of the
 // table hands in its source, `() => companyOsUntyped.from("<table>")`, from a
 // question on its own door (`vendorsPage`, `countOrders`), so the table is
 // named where check:table-ownership resolves it and the owner answers for its

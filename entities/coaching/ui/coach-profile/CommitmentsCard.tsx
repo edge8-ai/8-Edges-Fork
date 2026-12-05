@@ -12,7 +12,7 @@ import { type ActionResult } from "./shared";
 // first thing to ask about — then what they kept since last time, which is
 // what to recognise. The coach's own promises follow as a short list they tick
 // off. The employee's promises are theirs to move, on their own page; this
-// card reads them (self-reported, Khoa's rule).
+// card reads them (self-reported, by rule).
 export function CommitmentsCard({
   detail,
   lastHeldOn,

@@ -1,6 +1,6 @@
 "use client";
 
-// "What changed" on the organiser's plan page (TR.8, the design Khoa approved
+// "What changed" on the organiser's plan page (TR.8, the design approved
 // on 3 Nov): what the learners say as one quiet line (the plan's top feelings
 // from the programme read, or nothing until three people have reviewed), a
 // post box with the organiser's face, and the notes below exactly as the

@@ -2,7 +2,7 @@
 
 Date: 2026-10-21. Status: accepted.
 
-Records the Ladders design review (20 October 2026, Q1 to Q25), Khoa's rulings on the badge set and
+Records the Ladders design review (20 October 2026, Q1 to Q25), the rulings on the badge set and
 the emblem art the same night, and the approved prototype (version 2 of the Ladders artifact,
 approved 21 October 2026, whose emblems reached version 4 after two passes the same day). Vocabulary: the Ladders section of `entities/quests/GLOSSARY.md`,
 which moves to `entities/ladders/GLOSSARY.md` with ticket LD.1. Read beside ADR 0016 (training
@@ -14,7 +14,7 @@ purpose, inside a fence.
 ## Context
 
 Quests gives the four levels of learning and sharing a place in the product, but nothing
-pulls a person up them. Khoa asked what the pull should be and ruled out pay and reviews: the
+pulls a person up them. The review asked what the pull should be and ruled out pay and reviews: the
 pull is what games give, and what makes people play them for years. Visible locked
 achievements, titles and cosmetics, unlocks, rarity, being needed, and praise the moment the act
 lands.
@@ -23,10 +23,10 @@ Three facts shaped the answer.
 
 - **One scale would measure people on someone else's job.** Over the last 90 days the five
   builders (the engineers and the founder) shipped roughly 100 to 420 Human Tokens each, and
-  everyone else 0 to 50. The gap is structural, not effort. Khoa's line: "nobody is measured on
+  everyone else 0 to 50. The gap is structural, not effort. The ruling: "nobody is measured on
   a scale built for someone else's job". So there are two ladders, and nobody is placed on one
   against the other.
-- **The 13 September rule forbids per-person metrics.** On 13 September 2026 Khoa ruled that
+- **The 13 September rule forbids per-person metrics.** On 13 September 2026 it was ruled that
   metrics describe the work or its outcome, never a person, and that nothing is sliced by person.
   ADR 0016 and ADR 0020 both rest on it. A ladder is a per-person total by definition, so it can
   exist only as a carve-out with a fence that code enforces, not a promise in a screen.
@@ -96,8 +96,8 @@ replays every person from the source rows and repairs anything an event missed.
 The helms, borders and medals are the official Wild Rift, League and Dota 2 rank art itself:
 transparent images of the real emblems, used as they are and composed around the face. Three
 rounds of vector redraws (artifact versions 2 to 4) were rejected on 21 October: beside the
-originals they read as a clean imitation, and Khoa's verdict was that "an ok draw makes it look
-like a toy project", after his 20 October line that without the real thing "it's dumb and
+originals they read as a clean imitation, and the review's verdict was that "an ok draw makes it look
+like a toy project", after the 20 October line that without the real thing "it's dumb and
 boring, and no one will give a damn". The art is therefore private to Edge8. Because the entity
 is portable and so reaches the public fork, the emblem module is fork-excluded and
 `.github/fork-overlay/` ships a plain set under the same path (the vector set, a ringed circle
@@ -114,7 +114,7 @@ plain set and carries none of the official art. A licensing objection is what wo
   drawn. It fails twice. Borders go everywhere a face shows (Quests, the sidebar, the board,
   Spark, My Week), so a board with forty cards would replay forty people's histories per render.
   And the rank-up screen needs a before and an after at the moment the act lands, which a pure
-  read cannot give without storing the before somewhere. Khoa also ruled to "assume nobody
+  read cannot give without storing the before somewhere. It was also ruled to "assume nobody
   reads the database raw": the stored table is not an exposure, the door is the fence.
 - **Ranks visible by default, opt out.** Rejected: an opt-out turns the 13 September rule
   inside out. Hidden by default makes showing a tier a choice, like wearing a badge.
@@ -123,7 +123,7 @@ plain set and carries none of the official art. A licensing objection is what wo
   is not it.
 - **Seasons and resets.** Rejected 20 October: a reset takes away something earned, and a
   season adds a clock. Nothing here has a clock.
-- **Self-drawn emblems, or the plain set for everyone.** Rejected by Khoa after the version 1
+- **Self-drawn emblems, or the plain set for everyone.** Rejected after the version 1
   review: the art is the reward.
 
 ## Consequences
@@ -142,7 +142,7 @@ plain set and carries none of the official art. A licensing objection is what wo
 ## What would reopen it
 
 - A reader other than the person, or a teammate seeing more than what was chosen, wanted for a
-  real reason. That is a new attributed decision by Khoa, not a widening of a read.
+  real reason. That is a new attributed decision by the owner, not a widening of a read.
 - Evidence that the ladders pressure people rather than pull them: people asking to switch
   them off, or acts being split to farm points (ten one-line sparks where one would do). The
   remedy is to change the points table, never to add a comparison.

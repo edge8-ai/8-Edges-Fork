@@ -22,7 +22,7 @@ export const KERNEL_DECLARATION = "kernel/identity/permissions.ts";
 
 /**
  * The screens and actions that keep naming the atom of the entity they moved
- * out of (ADR 0025; Khoa, 2026-11-01). Moving a screen to the owner of the
+ * out of (ADR 0025; decided 2026-11-01). Moving a screen to the owner of the
  * tables it writes would otherwise mean renaming its atom, and an atom is a row
  * every grant in production points at. So the screen keeps the name, and this
  * list says which screen, which atom and why, until a later card renames the

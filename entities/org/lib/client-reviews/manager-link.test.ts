@@ -351,7 +351,7 @@ describe("when a member is handed to another client manager", () => {
   });
 });
 
-// Khoa's ruling 4 (2026-11-17): once the last member a client manager reviews
+// Ruling 4 (2026-11-17): once the last member a client manager reviews
 // in a cycle is withdrawn, their link is cancelled outright.
 describe("when a member is withdrawn", () => {
   it("leaves the manager's link live while they still review someone in the cycle", async () => {

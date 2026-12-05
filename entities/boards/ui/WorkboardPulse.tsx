@@ -14,7 +14,7 @@ import { WorkboardFilterSentence } from "./WorkboardFilterSentence";
 // The pulse (W.174): the shape of what is in view, in My Week's strip
 // language. One cell per lane, coloured by the lane's own accent so it reads as
 // the board in miniature, then the two kinds of attention the Flow tiles count.
-// Khoa, 2026-10-07: the board's UX was right and its page looked boring beside
+// Review of 2026-10-07: the board's UX was right and its page looked boring beside
 // My Week, whose strip is what makes that page feel alive.
 //
 // EVERY CELL IS A WAY IN, as each of My Week's cells is. Pressing one sets the

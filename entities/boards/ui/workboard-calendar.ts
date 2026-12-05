@@ -5,7 +5,7 @@ import { isOpen, isDone } from "@/entities/boards/lib/card-stage";
 // The Calendar view (W.109) — the Workboard's one date view: a month of due
 // dates and, beside it, the agenda that lists every card the month shows.
 //
-// W.175 (Khoa, 2026-10-07, designed by Fable from his "keep the calendar"):
+// W.175 (2026-10-07, designed by Fable from the owner's "keep the calendar"):
 // the mini month became a real one. Each day carries its cards (`cells[].cards`)
 // so the grid can show them, and the summary beside it went — "this week",
 // "next week" and "overdue" each repeated something the grid's rows or the
@@ -253,7 +253,7 @@ export function buildCalendar<T extends CalendarCard>({
     });
   }
 
-  // The overdue pile sits AFTER today, not above it (Khoa, 2026-09-23). On the
+  // The overdue pile sits AFTER today, not above it (decided 2026-09-23). On the
   // live board the pile held 24 cards, and first in the list it pushed today
   // below the fold: the view opened on what slipped rather than on what is due
   // now. So today leads, the pile follows it, and the days ahead come after.

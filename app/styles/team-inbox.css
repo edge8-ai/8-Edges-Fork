@@ -109,7 +109,7 @@
 .ti-tally-l { display: block; font-size: 12px; color: var(--color-grey-500); }
 .ti-cleared { margin: 4px 0 0; display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.45; color: var(--color-grey-600); }
 .ti-cleared .admin-icon { flex: none; width: 16px; height: 16px; margin-top: 1px; color: var(--color-ok-strong); }
-/* The list never grows the page (Khoa, 18 Oct): every reminder stays in it,
+/* The list never grows the page (decided 18 Oct): every reminder stays in it,
    and past this height it scrolls inside its own box. The soft shadows at the
    top and bottom appear only while there is more to scroll to. */
 .ti-box { margin-top: 12px; max-height: 440px; overflow-y: auto; overscroll-behavior: contain; padding: 0 10px 8px; border: 1px solid var(--color-grey-150); border-radius: 12px;

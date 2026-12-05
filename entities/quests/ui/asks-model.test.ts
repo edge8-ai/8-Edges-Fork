@@ -88,7 +88,7 @@ describe("the page's counting words", () => {
   it("says where an answer went, by the name the asker goes by", () => {
     expect(landedLine("answered", "Lena Lead")).toBe("Answered. Lena can see it.");
     // An answer to an ask that closed is recorded as late, and the line says so
-    // (AK.9, Khoa: "Say it shows late").
+    // (AK.9: "Say it shows late").
     expect(landedLine("answered_late", "Tam Nguyen (Kit)")).toBe("Answered late. Kit can see it.");
     expect(firstName("Pia")).toBe("Pia");
   });

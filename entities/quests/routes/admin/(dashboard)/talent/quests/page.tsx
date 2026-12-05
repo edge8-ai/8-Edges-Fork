@@ -1,5 +1,5 @@
-// /admin/talent/quests (QS.3; ADR 0020): who missed a Bounty, as Khoa approved
-// its prototype on 2026-10-27. Pick one Bounty and see, for each person you
+// /admin/talent/quests (QS.3; ADR 0020): who missed a Bounty, as its prototype
+// was approved 2026-10-27. Pick one Bounty and see, for each person you
 // reach on it, their Standing on each head: Missed, Turned in late, Turned in,
 // Accepted, Called or Handed back. A manager reaches their direct reports and
 // everyone on a required Bounty they gave; an admin reaches everyone. The rule

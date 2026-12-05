@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { calls, fakeSupabase, resetFake, script } from "@/kernel/data/testing/fake-company-os";
 import type { MinutesTranscript } from "@/kernel/messaging/lark-api";
 
-// The nightly transcript pass (K.73) under Khoa's rule of 2026-10-08: only a
+// The nightly transcript pass (K.73) under the rule of 2026-10-08: only a
 // 1-1 with a link that is not loaded is checked, and Lark's answer decides
 // what is written. Lark, the transcript store and the recap writer are faked
 // at their module seams.

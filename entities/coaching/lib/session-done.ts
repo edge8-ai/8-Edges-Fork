@@ -61,7 +61,7 @@ export function formatLabel(format: string | null): string | null {
 
 // The one line the employee gets. It asks for their own update rather than
 // reporting one: growth on this page is self-reported, and the coach marking
-// a session done never writes the employee's goal for them (Khoa, 2026-10-06).
+// a session done never writes the employee's goal for them (decided 2026-10-06).
 export function sessionDoneText(input: { coachName: string; dayLabel: string; hasNote: boolean }): string {
   const note = input.hasNote ? " and left you a note" : "";
   return (

@@ -6,7 +6,7 @@
 // Grouped so twenty-two near-identical rows read as what they are: by the date
 // each card was due (a tally per date up top), and within a date under the
 // card a subtask belongs to. Nothing folds; the list sits in a box of bounded
-// height that scrolls inside (Khoa, 18 Oct: "else it will run to infinite"),
+// height that scrolls inside (decided 18 Oct: "else it will run to infinite"),
 // and Clear all, or Clear these for one date, takes reminders off with Undo.
 // A reminder about a card that is no longer work is not shown at all, and the
 // line under the tallies says which went.

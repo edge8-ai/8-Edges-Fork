@@ -3136,7 +3136,7 @@ a.admin-vat-edit { color: var(--admin-info-ink); border-color: currentColor; tex
   box-shadow: var(--admin-shadow);
   /* Border and shadow only: the drag library moves the card with an inline
      transform every frame, and a transform transition made it trail the
-     cursor (Khoa, 2026-09-17). The hover lift is instant for the same reason. */
+     cursor (decided 2026-09-17). The hover lift is instant for the same reason. */
   transition: border-color var(--transition), box-shadow var(--transition);
 }
 .admin-kanban-card:hover {
@@ -3222,7 +3222,7 @@ a.admin-vat-edit { color: var(--admin-info-ink); border-color: currentColor; tex
    the server's markup and the browser's first paint agree. */
 /* THE ROW IS BACK ON A WIDE SCREEN (W.103.13), and folded below.
    W.103.5 folded it at every width, on the argument that a button saying what
-   you HAVE narrowed by is worth more than a row saying what you COULD. Khoa
+   you HAVE narrowed by is worth more than a row saying what you COULD. The owner
    used it and disagreed, for the reason the argument missed: a filter you
    have never opened is a filter you do not know exists, and the button's
    count tells a reader nothing about WHICH questions this board can answer.
@@ -3248,7 +3248,7 @@ a.admin-vat-edit { color: var(--admin-info-ink); border-color: currentColor; tex
   background-color: var(--admin-accent-soft);
 }
 /* The title is the thing you are looking for, so it is read first and read at
-   a distance: one size for everyone, no density toggle (Khoa, 2026-09-17).
+   a distance: one size for everyone, no density toggle (decided 2026-09-17).
    This much is shared by every board that renders a kanban card, because a
    bigger, better-spaced title only helps them. */
 .admin-kanban-card-title {
@@ -4720,7 +4720,7 @@ a.admin-vat-edit { color: var(--admin-info-ink); border-color: currentColor; tex
 .admin-shell .coach-row-actions-filled:hover { filter: brightness(0.95); }
 /* Inside the help shortlist the same control is quiet: the shortlist says who,
    the row below is where the coach acts, and five filled buttons in one block
-   plus one per row read as a wall of mint (Khoa, 2026-09-17). */
+   plus one per row read as a wall of mint (decided 2026-09-17). */
 .admin-shell .coach-roster-help-do .coach-row-actions-filled { background: var(--admin-surface); border-color: var(--admin-growth); color: var(--admin-ink); font-weight: 500; }
 .admin-shell .coach-roster-help-do .coach-row-actions-filled:hover { background: var(--admin-growth-soft); filter: none; }
 .coach-row-actions-note {
@@ -7290,7 +7290,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
 
 /* ─── My Coach visual system (K.29) ───────────────────────────────────────
    A deliberate departure from the admin consistency playbook for this one
-   page, approved by Khoa on 2026-09-16: the admin-* primitives stay where they
+   page, approved 2026-09-16: the admin-* primitives stay where they
    fit; the coach-* classes below are what they do not cover. One warm growth
    hue for what the member is building (ladder, goal fill, lit FAST checks,
    heatmap); the admin accent stays for the one primary action per view. One
@@ -7444,7 +7444,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
    width and nothing jumps. */
 /* The selector out-ranks the skin's `.coach-page .admin-link-btn`, which
    sets display too and, being later in the file, showed the toggle at
-   every width, where pressing it changed nothing (Khoa, 2026-09-17). */
+   every width, where pressing it changed nothing (decided 2026-09-17). */
 .coach-page .admin-link-btn.coach-ascent-toggle { display: none; }
 @media (max-width: 480px) {
   .coach-page .admin-link-btn.coach-ascent-toggle { display: inline-flex; margin-top: var(--admin-space-3); }
@@ -7556,7 +7556,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
 /* The gutter holds the plant and its caption at the top of the board and
    sticks there while a long board scrolls past: a board with ten cards is a
    thousand pixels tall, and a plant pinned to its foot was never on screen
-   (Khoa's preview, 2026-09-17). */
+   (seen in preview, 2026-09-17). */
 .coach-board-gutter { grid-area: plant; align-self: start; position: sticky; top: var(--admin-space-4); display: grid; gap: var(--admin-space-2); justify-items: center; }
 .coach-board-main { grid-area: board; min-width: 0; }
 .coach-board-foot { margin: 0; font-size: 12px; line-height: 1.35; color: var(--admin-text-body); text-align: center; }
@@ -7651,7 +7651,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
    paragraphs; drag looks like drag; the ring and the plant carry the feeling;
    and the skin drops the admin shadows for hairlines, rounder corners and a
    display face on section titles. Scoped to .coach-page so no other screen
-   moves. Still a deliberate departure from the admin playbook (Khoa,
+   moves. Still a deliberate departure from the admin playbook (approved
    2026-09-16), still nothing that scores or ranks a person. */
 .coach-page .admin-card { border-radius: 16px; box-shadow: none; border-color: var(--admin-line-soft); }
 .coach-page .admin-coach-section { padding: var(--admin-space-5); }
@@ -7770,7 +7770,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
 .coach-page .coach-rung--step-3 { padding-left: calc(var(--admin-space-3) * 3); }
 .coach-page .coach-rung-body { padding: var(--admin-space-1) 0; }
 /* The goal rung keeps its own room: without this the skin's 2px 0 above wins
-   on equal specificity and the bar lands on the rail (Khoa, 2026-09-17). */
+   on equal specificity and the bar lands on the rail (decided 2026-09-17). */
 .coach-page .coach-rung--goal .coach-rung-body { padding: var(--admin-space-3) 0 var(--admin-space-4) var(--admin-space-4); }
 @keyframes coach-land { 0% { transform: scale(1); } 40% { transform: scale(1.35); background: var(--admin-growth-soft); } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) {
@@ -7870,7 +7870,7 @@ a.dash-tile:hover { border-color: var(--admin-accent); }
    K.45 took it off Stuck; it is now a quiet control that says what it does.
    The 44px target comes from the coarse-pointer block below. */
 /* Ink, not ink-2: --admin-text-body is 4.18:1 on white, under AA for a
-   control at this size. The wider question of that token is Khoa's to take. */
+   control at this size. The wider question of that token is the owner's to take. */
 .coach-page .coach-remove { color: var(--admin-ink); text-decoration-color: var(--admin-line-strong); }
 .coach-page .coach-remove:hover { color: var(--admin-ink); text-decoration-color: currentColor; }
 @media (pointer: coarse) {
@@ -8703,7 +8703,7 @@ body:has(.wb-drawer-bottombar) .admin-toast-layer {
   animation: admin-fade 0.15s ease;
 }
 /* The whole message wraps instead of ending in "…": a toast that cut its own
-   sentence off told nobody anything (Khoa, 14 Oct).
+   sentence off told nobody anything (decided 14 Oct).
    min-width: 0 lets the text shrink beside Undo and × rather than push them out. */
 .admin-toast-text {
   min-width: 0;
@@ -9780,7 +9780,7 @@ a.wb-pill.is-static { cursor: pointer; color: var(--admin-accent); }
 
 /* ── Comfortable and compact (W.92.3) ──────────────────────────────────── */
 /* Compact takes its room out of the padding and the labels, NEVER out of the
-   title: one size for everyone (Khoa, 2026-09-17), because the title is the
+   title: one size for everyone (decided 2026-09-17), because the title is the
    thing you are looking for and it is read at a distance. Shrinking it would
    save the most pixels and cost the board the thing it is for. */
 /* The labels go and their carriers stay: an avatar still says who and the ⚡
@@ -10583,7 +10583,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
    .wb-board, which only WorkboardKanban passes, so the eight other surfaces
    rendering the same kernel component and the same WorkboardCard are
    untouched — the lane width in particular is the Workboard's decision
-   (Khoa, 2026-09-22) and not yet anyone else's. */
+   (decided 2026-09-22) and not yet anyone else's. */
 
 /* The lane: one number, held. It was `flex: 1 1 268px; max-width: 332px`,
    which stretched every lane to its 332px cap and then left ~198px of dead
@@ -10739,7 +10739,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
    leaves --admin-err and --admin-warn to mean overdue, blocked and aging. */
 .wb-face-pri.is-high { color: var(--admin-ink); font-weight: 700; }
 /* The client follows the facts from the left and the avatar holds the right
-   end, on the same line or the next (W.167, Khoa: "move assignee logo to the
+   end, on the same line or the next (W.167: "move assignee logo to the
    right, keep client name on the left"). The end takes the rest of its line
    so the two can sit apart; pushed right as a pair, a wrapped client and
    avatar sat bunched at the far side of an empty line. */
@@ -10921,7 +10921,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
 }
 
 /* ─── W.103.12 · the board gets the room it was not using ────────────────
-   Khoa, 2026-09-22, holding our board beside ClickUp's: ours looks cramped.
+   Review of 2026-09-22, holding our board beside ClickUp's: ours looks cramped.
    Measured, every spacing value of ours was about 60% of theirs — 10/12px of
    card padding against ~16, 8px between cards against ~12, 12px between lanes
    against ~26 — and there were 204px of dead gutter at a 1728px window paying
@@ -10948,7 +10948,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
 .wb-board .admin-kanban-add { margin: 0 var(--admin-space-3) var(--admin-space-3); }
 
 /* ─── W.103.13 · the toolbar, second pass ────────────────────────────────
-   Khoa on the one-row toolbar: the search is too long, and "Filters" does not
+   Review of the one-row toolbar: the search is too long, and "Filters" does not
    say what filters there are. Both are about a row that got short at the cost
    of saying less. */
 
@@ -10967,7 +10967,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
 }
 
 /* ─── W.174 · the page around the board, in My Week's language ────────────
-   Khoa, 2026-10-07: the board's UX is right and its page looks boring beside
+   Review of 2026-10-07: the board's UX is right and its page looks boring beside
    My Week. Nothing here touches a lane or a card (.wb-board and the shared
    .admin-kanban-* rules are as they were); it is the chrome around them,
    borrowing My Week's vocabulary: white cells on the grey page, a lane's own
@@ -11005,7 +11005,7 @@ a.admin-myweek-board:focus-visible { outline: 2px solid var(--admin-accent); out
 .wb-toolbar-end > .admin-viewtoggle button.is-active .admin-icon { color: var(--admin-accent); }
 .wb-toolbar-end > .admin-viewtoggle button:focus-visible { outline: 2px solid var(--admin-accent); outline-offset: 1px; }
 /* W.176: below 1,300px of TOOLBAR the views show their shapes and keep their
-   names for a screen reader and a hover title. Khoa's laptop gives the toolbar
+   names for a screen reader and a hover title. A typical laptop gives the toolbar
    1,186px beside the sidebar, where the names cost the filters their line:
    the week filter wrapped to a row of its own and every lane lost 50px. The
    toolbar is its own container so the sidebar counts, which a viewport query
@@ -11318,7 +11318,7 @@ body:has(.deals-board .admin-kanban-card.is-dragging) .deals-dock.admin-kanban-c
 .apps-board .admin-kanban-card-meta > .admin-badge { flex: none; }
 .apps-board .admin-kanban-card-meta > .admin-kanban-card-sub { flex: none; }
 /* ─── W.107 · the quiet card and the status-badge head ───────────────────
-   Khoa set the board beside ClickUp (2026-09-22) and found it packed: two
+   Set beside ClickUp (2026-09-22), the board read as packed: two
    colour systems on every card (the lane rail and the card edge), a chip row
    on every card, a head doing four jobs. A four-variant prototype settled the
    shape — a filled status badge over a faintly tinted lane, the card's
@@ -11370,7 +11370,7 @@ body:has(.deals-board .admin-kanban-card.is-dragging) .deals-dock.admin-kanban-c
 .wb-page .admin-kanban-add:hover { background: transparent; color: var(--admin-accent); }
 
 /* ─── W.108 · the List reads at rest and edits on click ──────────────────
-   Khoa set the List beside ClickUp (2026-09-22) and called it funky: every
+   Set beside ClickUp (2026-09-22), the List read as funky: every
    row was a form — five selects and a date input — with "dd/mm/yyyy" printed
    wherever a card had no due date, full sprint names stretching the Sprint
    column, and titles wrapped to three lines in a narrow Card column. The
@@ -11506,7 +11506,7 @@ body:has(.deals-board .admin-kanban-card.is-dragging) .deals-dock.admin-kanban-c
 .wb-page .wb-list .wb-list-pri.is-high { color: var(--admin-ink); }
 
 /* ─── W.175 · the List in the W.174 language ─────────────────────────────
-   The prototype Khoa approved on 2026-10-07: the same rows and the same edits,
+   The prototype approved 2026-10-07: the same rows and the same edits,
    read more calmly and tied to the other two views by their colours. */
 
 /* The head: small muted labels; the sorted column carries the accent. The
@@ -11566,7 +11566,7 @@ body:has(.deals-board .admin-kanban-card.is-dragging) .deals-dock.admin-kanban-c
    rules they already had, and every value below is a token. Priority gets no
    hue (W.48); --admin-err is spent on overdue and on nothing else. */
 /* ─── W.175 · a real month, and a pane beside it ─────────────────────────
-   Khoa on W.109's view: it repeated itself (Overdue in the pulse, in the
+   Review of W.109's view: it repeated itself (Overdue in the pulse, in the
    figures under the mini month and again in the agenda head) and left a tall
    empty column under a 260px mini month. Fable's direction, which he chose
    over a stacked one: a real month grid with the cards on their days, and a
@@ -13001,7 +13001,7 @@ a.admin-approval-cta:hover { border-color: var(--admin-accent-strong); color: va
 
 /* The pull tab: the sidebar's own colour, joined to its edge by two concave
    fillets, so it reads as part of the panel to push in or pull out. Centred
-   on the heading's line, so it reads as belonging to the heading's row. Khoa
+   on the heading's line, so it reads as belonging to the heading's row. The owner
    kept it over TH.30's round seam button (TH.31): it is easier to find and
    says what it does. */
 .shell-edge-wrap { position: absolute; top: 13px; left: 100%; z-index: 2; display: inline-flex; }

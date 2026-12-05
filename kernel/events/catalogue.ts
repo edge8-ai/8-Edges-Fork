@@ -305,7 +305,7 @@ export const EVENTS = {
   // The inbox listens and tells the spark's author, by name, with the words;
   // the ideas page works with no listener. Admires and me-toos are deliberately
   // not facts here: they show on the page, and only a build or a pick-up is
-  // worth a line in somebody's inbox (Khoa, 2026-10-07).
+  // worth a line in somebody's inbox (decided 2026-10-07).
   "idea.built": z.object({
     ideaId: z.string().min(1),
     buildId: z.string().min(1),

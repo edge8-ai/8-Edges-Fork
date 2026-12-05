@@ -10,11 +10,11 @@ import { isOpen, isDone } from "@/entities/boards/lib/card-stage";
 
 // The Calendar's month (W.175, replacing W.109's mini month).
 //
-// Khoa on the W.109 view: it repeated itself and left a tall empty column
+// Review of the W.109 view: it repeated itself and left a tall empty column
 // under a 260px mini month. On the first redesign, which took the month away
 // for a row of week cells: "keep the calendar". Fable researched how ClickUp,
 // Google Calendar, Notion and Asana pair a month with a list, and this is the
-// direction Khoa chose: a REAL month — the cards on their days — beside a pane
+// direction chosen: a REAL month — the cards on their days — beside a pane
 // that lists every one of them in full (WorkboardCalendar.tsx).
 //
 // A DAY SHOWS UP TO THREE CARDS. A fourth would make the rows uneven, so a

@@ -263,7 +263,7 @@ describe("pickUpSpark · a spark becomes a Workboard card (ID.2.8)", () => {
     expect(published).toHaveLength(0);
   });
 
-  // W.184: the cards Khoa picked up on 8 Oct were P3 and in no sprint, so the
+  // W.184: the cards picked up on 8 Oct were P3 and in no sprint, so the
   // board's This sprint group never showed them.
   it("makes the card P2 and puts it in the board's current sprint", async () => {
     sharedIdea = theirs;

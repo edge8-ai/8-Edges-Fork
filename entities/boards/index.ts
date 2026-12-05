@@ -75,7 +75,7 @@ export * from "./lib/carry-history-read";
 // deal that opens a client's delivery boards (S.2).
 export { subscriptions } from "./lib/subscriptions";
 // The by-hand backfill that asks for a stamp on every PR link without a
-// current one (F8). Nothing calls it; it runs only on Khoa's word, so knip is
+// current one (F8). Nothing calls it; it runs only on the owner's word, so knip is
 // told it is public rather than left to report it unused.
 export {
   /** @public */

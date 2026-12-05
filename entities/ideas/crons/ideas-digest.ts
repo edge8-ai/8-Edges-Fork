@@ -220,7 +220,7 @@ async function handler() {
   const { subject, html, lark } = composeDigest({ builds, learnings, pickedUp, shipped, ideasUrl: `${origin}${TEAM_IDEAS_PATH}` });
 
   // 3. The founder email. The recipient is unchanged; whether the round-up
-  // goes to the whole team is Khoa's open decision (TH.7.1).
+  // goes to the whole team is the owner's open decision (TH.7.1).
   const emailOk = await sendTransactionalEmail({ to: FOUNDER_EMAIL, subject, html });
   if (!emailOk) failures.push({ subject: "founder email", step: "send the digest email", error: "the email was not sent" });
 

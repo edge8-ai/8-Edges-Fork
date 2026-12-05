@@ -16,7 +16,7 @@ export const PREVIEW_SECONDS = 600;
  */
 export const VIDEO_SECONDS = 3600;
 
-/** 500 MB, the bucket's own limit and the project's global one (Khoa, 5 Oct). */
+/** 500 MB, the bucket's own limit and the project's global one (decided 5 Oct). */
 export const MAX_FILE_BYTES = 500 * 1024 * 1024;
 
 /** What the bucket accepts, and the short word a file row shows for each. */

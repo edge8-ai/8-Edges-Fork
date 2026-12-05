@@ -57,7 +57,7 @@ export function marketingFallback(origin) {
 // `appSegments` are the App's top-level page folders, read from app/ below so
 // an entity that adds a page is covered without anyone editing this list.
 // Everything under one moves, its files too (a proposal's .html page), and
-// that includes the retreat pages, public pages Khoa moved to the App's host
+// that includes the retreat pages, public pages moved to the App's host
 // on 29 October 2026; a permanent redirect carries their ranking. On the App's
 // host, robots.txt and sitemap.xml are the App's own (library's api/app-host),
 // because there they describe the App's public pages; on the public domain

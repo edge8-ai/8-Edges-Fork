@@ -79,7 +79,7 @@ export default async function MemberProfilePage(props: { params: Promise<{ id: s
   if (!Dressed) return postcard;
   const tabParam = (await props.searchParams)?.tab;
   // No handle: a teammate's GitHub login is not among the directory's fields,
-  // and widening them waits on Khoa's ruling (LD.6 review). The owner sees theirs.
+  // and widening them waits on a ruling (LD.6 review). The owner sees theirs.
   // The player card lists what the postcard already shows anyone on the team.
   const facts = [
     profile.positionTitle ? { label: "Role", value: profile.positionTitle } : null,

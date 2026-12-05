@@ -26,7 +26,7 @@ type SendResolution =
   | { kind: "manual" }
   | { kind: "refused"; error: string; needsZone: boolean };
 
-/** The reminder goes this many working days before the due date: approved by Khoa on 2026-11-17 (spec, "Khoa's rulings", 2). The scheduler in ./member-email-scheduler sends it. */
+/** The reminder goes this many working days before the due date: approved 2026-11-17 (spec, rulings, 2). The scheduler in ./member-email-scheduler sends it. */
 const REMINDER_WORKDAYS = 3;
 
 const clientWord = (c: PlanClient) => c.name ?? "the client";

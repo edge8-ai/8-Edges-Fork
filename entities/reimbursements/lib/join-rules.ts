@@ -5,7 +5,7 @@
 // The owner joins a lone bank deduction to the receipt abroad it paid for, and
 // a lone red invoice to the Vietnamese receipt it invoices, whichever came
 // first. Until then the two rows are two purchases, each paid. Nothing joins by
-// itself (Khoa, 2026-11-06: "auto join is annoying"): the page offers the
+// itself (decided 2026-11-06: "auto join is annoying"): the page offers the
 // receipts a row may join, nearest first, and the owner picks.
 //
 // Pure, and free of entity imports, so the claim page's client components and

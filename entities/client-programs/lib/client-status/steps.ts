@@ -8,7 +8,7 @@
 // driver advances gather, draft and check by one step per tick; a page that
 // passes the check is ready, which is where the run ends.
 //
-// Ready is the account owner's draft (Z.12.1, Khoa, 9 Oct 2026): it sits on the
+// Ready is the account owner's draft (Z.12.1, 9 Oct 2026): it sits on the
 // client's Weekly status page beside the team client hub, and the owner reads
 // it, edits it and shares it with the client themselves. Nothing asks for an
 // approval and nothing is released, so the table's ask, release, released and

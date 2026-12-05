@@ -1,13 +1,13 @@
 # ADR 0022 — The Marketing site gets its own repository, and the App moves to app.edge8.ai
 
 Date: 2026-10-25. Status: accepted. ADR 0034 amended its **Reads** decision on 2026-10-29,
-and Khoa reverted that amendment the same day: the site reads with the service-role key, as
-below. 0034's App-side moves and its fork-website decision still stand. Khoa amended the
-**domains** on 2026-10-29 (the Hybrid shape, below): people see the result decided here, but
+and that amendment was reverted the same day: the site reads with the service-role key, as
+below. 0034's App-side moves and its fork-website decision still stand. The
+**domains** were amended on 2026-10-29 (the Hybrid shape, below): people see the result decided here, but
 the App keeps edge8.ai and www.edge8.ai on its own Vercel project. On 2026-12-01 the public
 workflow, help and retreat pages moved from the App into the Marketing site (amendment below).
 
-Records the marketing-split design review of 21 October 2026 (Q1 to Q24, Khoa), raised by Dave on
+Records the marketing-split design review of 21 October 2026 (Q1 to Q24), raised by Dave on
 20 October, and the domain ruling of 25 October (Q25 to Q27). The first draft of this ADR put
 the Marketing site on edge8.co. The CEO wanted one domain instead, and that version never
 merged. Card M.15 holds the phases, and card M.17 holds the Front door. Vocabulary: **Marketing
@@ -60,8 +60,8 @@ domain only decides which side pays for the move.
 
 ## Amendment, 29 October 2026: the Hybrid domain shape
 
-Khoa chose between moving the domains to the Marketing site's project, as decided above, and
-keeping them where they are. He kept them where they are, because of what moving them would
+The choice was between moving the domains to the Marketing site's project, as decided above, and
+keeping them where they are. They stayed where they are, because of what moving them would
 have asked of every integration in the Consequences below.
 
 - **The App's Vercel project (`edge8-web`) keeps edge8.ai and www.edge8.ai, and also serves
@@ -78,7 +78,7 @@ have asked of every integration in the Consequences below.
   on app.edge8.ai, a page the App does not own permanently redirects to www.edge8.ai, and `/`
   serves the Front door. `/api/*` is never redirected, on either host, because webhooks do
   not follow redirects. A few App pages that rank on the public domain stay there and are
-  served on both hosts; Khoa decides that list (`SHARED_SEGMENTS`), because moving a page off
+  served on both hosts; the owner decides that list (`SHARED_SEGMENTS`), because moving a page off
   it moves its ranking.
 - **Sign-in starts and finishes on app.edge8.ai**, because the sign-in pages are App pages
   and redirect there. Supabase Auth must allow app.edge8.ai as a redirect target.
@@ -96,7 +96,7 @@ once on the new host.
 ## Amendment, 1 December 2026: the public workflow, help and retreat pages move to the Marketing site
 
 Dave's SEO audit of www.edge8.ai found that the workflow pages moved to app.edge8.ai on
-29 October, so the links they earned built up the subdomain. Khoa moved them, and the help
+29 October, so the links they earned built up the subdomain. They moved, with the help
 pages, into the Marketing site's repository on 30 November rather than serve them from the
 App on www. On 1 December he moved the retreat pages (`/saigon-private` and
 `/the-vietnam-experience`) with them. Reserving one stays an App page: the reserve form, the
@@ -123,7 +123,7 @@ above, was removed on 29 October.
   underneath, with Next.js multi-zones in place of Vercel microfrontends.
 - **companyos.edge8.ai.** This was rejected for app.edge8.ai, because "Company OS" is a
   retired name and App is the term this repository uses.
-- **A restricted key that can read only `site` views.** This was rejected for now. Khoa's
+- **A restricted key that can read only `site` views.** This was rejected for now. The
   ruling is that the content team asked for independence and owns what breaks. It can be
   switched later without changing the write path.
 - **The site writes final rows (person, inquiry, application) itself.** This was rejected

@@ -1,4 +1,4 @@
-// An internal provider's slots, decided by Khoa on 2026-10-29 ("in the
+// An internal provider's slots, decided on 2026-10-29 ("in the
 // entity", ADR 0026): htt declares its slots in entities/htt/slots.ts like any
 // other provider, and a deployment without htt never reads that file, so a page
 // that takes one of its slots is handed the empty fallback. These generate the

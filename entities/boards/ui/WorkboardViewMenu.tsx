@@ -23,7 +23,7 @@ import { SORTS, type GroupingId, type SortId } from "./workboard-filter-params";
  * is to get you to a card. What stays in the row is what you either read or
  * reach for constantly: the search, the filters, the view you are in, and New.
  *
- * The density pair was here too and is gone (W.103.13, Khoa: "that compact
+ * The density pair was here too and is gone (W.103.13, review: "that compact
  * thing is completely useless"). It had stopped earning its place on its own
  * terms as well — it bought 14% of a card's height by tightening whitespace,
  * and after W.103.12 the whitespace is the point.

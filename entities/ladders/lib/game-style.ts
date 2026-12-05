@@ -1,4 +1,4 @@
-// The reader's game style (QS.11, decided by Khoa on 2026-10-21): on until the
+// The reader's game style (QS.11, decided 2026-10-21): on until the
 // person turns it off, for themselves alone. The Profile reads it here; the
 // Quests page that once took it as a page slot is gone (AK.4).
 import { readOr } from "@/kernel/data/read";

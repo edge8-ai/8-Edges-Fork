@@ -104,7 +104,7 @@ export type AgentState = "queued" | "working" | "stuck" | "done" | "not_doing";
 
 /**
  * Where a campaign stands, as a column on the board. The card is the campaign,
- * due on its publish date, so it is Done once every post is out (Khoa,
+ * due on its publish date, so it is Done once every post is out (decided
  * 2026-10-30), not when the writer finishes drafting, which can be weeks
  * before. Until then it says where the work is: To Do before the writer
  * starts, Doing while it drafts or the posts go out, Waiting while the writer

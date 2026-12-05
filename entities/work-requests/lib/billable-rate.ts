@@ -3,7 +3,7 @@ import { currentBillableRate } from "@/entities/finance";
 
 // What a contractor's hour costs the client, for work-request billing. It moved
 // here from company-os's client invoicing when finance took the invoicing and
-// work-requests took the rest of the flow (ADR 0025; Khoa, 2026-11-01).
+// work-requests took the rest of the flow (ADR 0025; decided 2026-11-01).
 /**
  * The contractor's current client-billable rate in USD cents, resolved via
  * team_members → compensation (comp_type 'billable', default 100% markup on

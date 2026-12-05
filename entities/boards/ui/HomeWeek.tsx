@@ -2,7 +2,7 @@
 // the same model the My week page draws (boards' readMyWeek + myWeek), so the
 // two can never count a person's cards differently, and shows only what
 // matters this morning: the plant, what is late or due, and Next up with Start.
-// Everything else is one click away on My week, which has it all (Khoa,
+// Everything else is one click away on My week, which has it all (decided
 // 2026-10-09). It is boards' view of boards' model, so it lives here and the
 // team home, a route body, renders it from boards' door (A.88).
 import Link from "next/link";

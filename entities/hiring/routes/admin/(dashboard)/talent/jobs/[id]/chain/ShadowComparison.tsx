@@ -6,7 +6,7 @@ import type { RequisitionChainView } from "@/entities/hiring/lib/chain/view";
 // What the chain would have done (Z.9, spec section 10): each application a
 // shadow round covered, the lane the chain proposed, what a person actually
 // did, and the message it drafted and did not send. Counted, never judged by
-// the chain; going live is Khoa's switch once the counts are met.
+// the chain; going live is the owner's switch once the counts are met.
 
 const LANE_WORD = { advance: "Advance", decline: "Decline", hold: "Hold" } as const;
 const HUMAN_WORD = { advanced: "Advanced to an interview", rejected: "Rejected", open: "Still open" } as const;

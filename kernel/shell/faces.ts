@@ -15,7 +15,7 @@
 // The provider is asked on behalf of a viewer and applies the viewer's own
 // choice itself: with it off it answers nothing, so every face that viewer sees
 // is plain whatever its wearer chose, and no page has to remember the rule
-// (Khoa, 2026-10-21).
+// (decided 2026-10-21).
 //
 // Keyed on globalThis with Symbol.for, because Next gives each layer
 // (instrumentation, routes, actions) its own copy of a module (W.170); the

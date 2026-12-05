@@ -1,8 +1,8 @@
 # ADR 0034 — A second application reaches the database through its own role, a schema of views and an intake table
 
-Date: 2026-10-29. Status: **superseded on 2026-10-29 by Khoa**, after step 4 shipped. The
+Date: 2026-10-29. Status: **superseded on 2026-10-29**, after step 4 shipped. The
 marketing site reads the shared database with the normal service-role key, as ADR 0022 first
-decided. Khoa's reason for the split is only that marketing work ships from its own repository
+decided. The owner's reason for the split is only that marketing work ships from its own repository
 and Vercel project and cannot break edge8-web's deploys: "that's it, don't over build stuff".
 
 What still stands from this ADR is the App-side preparation it ordered, now on production
@@ -23,7 +23,7 @@ The rest of this record is kept as written, so the reasoning that was overruled 
 
 This ADR amends ADR 0022 (the Marketing site gets its own repository). It changes 0022's
 **Reads** decision and reverses its rejection of "a restricted key that can read only `site`
-views". 0022 rejected that key "for now", on Khoa's ruling that the content team owns what
+views". 0022 rejected that key "for now", on the ruling that the content team owns what
 breaks. This ADR keeps that ownership and changes only when the team learns of a break: it
 moves the warning from production to the App's own migration review.
 
@@ -188,7 +188,7 @@ and reaches the database through one schema the App publishes for it:
 
 ## Decided
 
-Khoa decided all three open questions on 2026-10-29:
+All three open questions were decided on 2026-10-29:
 
 1. **The warning moves from production to db-review.** The contract replaces 0022's
    service-role reads.

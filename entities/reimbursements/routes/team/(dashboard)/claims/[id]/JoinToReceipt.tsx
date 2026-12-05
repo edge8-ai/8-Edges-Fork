@@ -12,7 +12,7 @@ import { joinOwnRow } from "../actions";
 // carries (RB.26): "Paid for [receipt] Join", or "Red invoice for [receipt]
 // Join". The receipts are the ones it may join, nearest first (join-rules
 // `joinTargets`), so the likeliest is already picked; nothing joins until the
-// owner presses Join (Khoa, 2026-11-06: "auto join is annoying"). A bank
+// owner presses Join (decided 2026-11-06: "auto join is annoying"). A bank
 // deduction with no receipt to join yet says what to drop; a red invoice can
 // stand alone, so it then says nothing. `may` carries reimbursements.mine from
 // the page (ADR 0014): hiding is a courtesy, the action's own guard is the rule.

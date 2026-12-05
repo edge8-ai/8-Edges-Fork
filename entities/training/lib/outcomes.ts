@@ -4,7 +4,7 @@
 // suggestion from an organiser or from a certification they earned, and only
 // they read it (ADR 0016): an organiser who suggests one never learns whether
 // it was added. A dismissed suggestion is kept, so the same certificate is
-// never offered twice (Khoa, 2026-11-02).
+// never offered twice (decided 2026-11-02).
 //
 // The tables' keys already refuse a credit for a training or plan the person
 // was never on. They cannot see removed_at or the answer, so every write here

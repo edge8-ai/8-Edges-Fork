@@ -1,5 +1,5 @@
 // The Supabase tables the work-requests entity owns (design §4). The contractor
-// work-request flow became its own entity with ADR 0025 (Khoa, 2026-10-29): a
+// work-request flow became its own entity with ADR 0025 (decided 2026-10-29): a
 // client asks for work in the portal, a contractor does it through /work/[token],
 // an admin backstops it from Operations, and the hours are billed to the client
 // and paid to the contractor at month end. The two tables moved here from portal

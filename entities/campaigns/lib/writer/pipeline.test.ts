@@ -380,7 +380,7 @@ describe("with auto-publish on", () => {
   });
 });
 
-// Khoa's decision (R3.350 review): a brand with no hero colours (any brand on a
+// Decided in the R3.350 review: a brand with no hero colours (any brand on a
 // fork, until it gets them) has no hero drawn, and the writer carries on and
 // says so, as it does for a social post whose brand has no look.
 describe("a brand with no hero colours", () => {

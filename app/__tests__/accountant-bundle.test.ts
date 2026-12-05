@@ -126,7 +126,7 @@ describe("the Accountant bundle", () => {
   });
 
   it("keeps the legal entities' registration details, but never adds an entity or renames one", () => {
-    // Khoa, 2026-10-08: the Accountant keeps tax number, registration number,
+    // Decided 2026-10-08: the Accountant keeps tax number, registration number,
     // address and the rest current, as Vietnamese law asks; creating an entity
     // and changing its name stay the Super Admin's.
     expect(PERMISSIONS.atoms["org.legal-registration"]?.holders).toContainEqual({ role: "accountant", scope: "all" });

@@ -16,7 +16,7 @@ import type { GroupingId } from "./workboard-filter-params";
 // card inherits from its board) the board must say so rather than let the card
 // spring back and look broken.
 //
-// Assignee is one of the five on purpose (Khoa, 2026-09-17). It is a view you
+// Assignee is one of the five on purpose (decided 2026-09-17). It is a view you
 // pick to FIND cards, never a figure the system computes about a person: a
 // person's column shows the same card count every other column shows and
 // nothing more, which is why nothing here aggregates, scores or ranks by

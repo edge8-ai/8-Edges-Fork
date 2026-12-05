@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { calls, fakeSupabase, resetFake, script } from "@/kernel/data/testing/fake-company-os";
 
 // RB.26.6: the AI's read of what a file is, is a default; its owner can change
-// it in Edit (Khoa, 2026-11-06: "not allowing human override is dumb"). Driven
+// it in Edit (decided 2026-11-06: "not allowing human override is dumb"). Driven
 // on the kernel's fake; the reader is stubbed.
 vi.mock("@/kernel/data/supabase", () => fakeSupabase());
 const audits: Record<string, unknown>[] = [];

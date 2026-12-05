@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { portalNav } from "./ui/portal-nav";
 
-// Z.12.1 (Khoa, 9 Oct 2026): the weekly client status is the account owner's
+// Z.12.1 (9 Oct 2026): the weekly client status is the account owner's
 // draft, which they share with the client themselves. Nothing is released into
 // the portal any more, so the portal's Weekly status section went with the
 // release: no route, no mount, no nav row, no home card, and no declared page.

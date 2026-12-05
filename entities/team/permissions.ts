@@ -31,8 +31,8 @@ export const permissions: EntityPermissions = {
   },
   holders: {
     // AC.19 kept who's who, the plans, the ideas feed and the vendors out of
-    // the Contractor baseline, behind the Company role. AE.3 (Khoa,
-    // 2026-10-08) puts the Company module back in the baseline, one atom at a
+    // the Contractor baseline, behind the Company role. AE.3
+    // (2026-10-08) puts the Company module back in the baseline, one atom at a
     // time: contractor is a holder on each Company page atom rather than being
     // handed the company role, so one page can leave the baseline later by
     // deleting one holder. The company role stays for anyone granted it.

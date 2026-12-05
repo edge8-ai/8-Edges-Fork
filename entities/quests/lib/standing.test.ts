@@ -105,7 +105,7 @@ describe("decide: a Handed back row the Quests page wrote", () => {
 describe("decide: a required Bounty", () => {
   const accepted: PartyRow = { ...ROW, standing: "accepted", acceptedAt: WEDNESDAY.toISOString() };
 
-  // Khoa, 17 November 2026: "Required ask can not be declined. It's a task, if
+  // Decided 17 November 2026: "Required ask can not be declined. It's a task, if
   // you missed the deadline, it's recorded and it will affect you." There is no
   // decline to say (the type pin is under "a party member speaks only about
   // their own row"), so a required row never becomes Handed back, and what
@@ -166,7 +166,7 @@ describe("decide: the head closes, then a late Turn-in lifts the Missed", () => 
     expect(decide(ROW, BOUNTY, HEAD, MAI, { say: "turn_in", text: "Just before" }, FRIDAY_BEFORE)).toMatchObject({ write: { party: { late: false } } });
   });
 
-  // Khoa, 15 November 2026 (A.96): a person the Quests page left Handed back may
+  // Decided 15 November 2026 (A.96): a person the Quests page left Handed back may
   // still turn in once the head has closed, recorded as late, the same as anyone
   // still out.
   it("takes a Turn-in from a person who handed back once the head has closed, recorded as late", () => {

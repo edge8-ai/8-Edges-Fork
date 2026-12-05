@@ -2,7 +2,7 @@
 
 // The owner's profile page as a whole (LD.10): the game screen with its four
 // tabs while their game style is on, and the postcard view while it is off.
-// Khoa, 28 Oct 2026: "the none game view is the Post Card view". The postcard
+// Decided 28 Oct 2026: "the none game view is the Post Card view". The postcard
 // view is Your profile with two tabs, Postcard and My details, and the game
 // style switch in its header so turning the game back on is one click.
 //

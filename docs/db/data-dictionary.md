@@ -2638,7 +2638,7 @@ Status: active
 Origin: the training entity only: the member reviews a training on My Training's Cool-down tray after saying they went (TR.3). Editable or removable for seven days from the training's end (from when it was logged, for one the member logged after it ended), final after; the window is held by the entity's code. The foreign key onto training_attendance (id, status) holds the rest: a review exists only on an attended row, and the row cannot change to skipped until the review is removed.
 Usage: the member's own My Training; counted only inside the programme read, under its three-person minimum (TR.7), and in the member's own personal read (TR.10).
 Reuse: how one attended training landed for the person who took it. One row per attendance row.
-Do not: show one person's review to a manager, coach, organiser or admin, or put a name on a note the member did not sign or after they have left (ADR 0016); let anyone but the member write it; reuse the survey tables for this (a review is a fixed core, not a survey). Removing a review deletes the row, a deliberate exception to soft delete (Khoa, 2026-10-12): "remove my review" means it is gone.
+Do not: show one person's review to a manager, coach, organiser or admin, or put a name on a note the member did not sign or after they have left (ADR 0016); let anyone but the member write it; reuse the survey tables for this (a review is a fixed core, not a survey). Removing a review deletes the row, a deliberate exception to soft delete (decided 2026-10-12): "remove my review" means it is gone.
 Columns:
 - id: Primary key.
 - attendance_id: The member's attendance row (training_attendance) the review is about; one review per row.
@@ -4784,7 +4784,7 @@ Executed 28 Aug 2026, applied directly (not in migration history): `campaigns` d
 
 Written 25 Sep 2026, pending apply (`20260925100000_capacity_model`, card S.7): `availability_blocks` dropped. It modelled availability per person, which the capacity model deliberately does not (roles and hours, never people), and no code read it; `capacity_roles` and `capacity_commitments` replace it. Its three production rows are recorded by id in the migration.
 
-Written 29 Oct 2026, applied 30 Oct 2026 (`20261029180000_remove_site_schema_and_role`, card A.79.11, #2438): the `site` schema, its views `site.posts` and `site.open_roles`, the table `site.intake` and the role `site_app` were dropped, the day `20261029160000` created them for ADR 0034's site contract. Khoa decided the marketing site keeps the normal full-database access instead. Nothing ever read or wrote them; intake held no rows and the role never had a password.
+Written 29 Oct 2026, applied 30 Oct 2026 (`20261029180000_remove_site_schema_and_role`, card A.79.11, #2438): the `site` schema, its views `site.posts` and `site.open_roles`, the table `site.intake` and the role `site_app` were dropped, the day `20261029160000` created them for ADR 0034's site contract. It was decided that the marketing site keeps the normal full-database access instead. Nothing ever read or wrote them; intake held no rows and the role never had a password.
 
 Superseded, still present because code references them — remove the code paths, then drop: `tags` + `taggables`.
 

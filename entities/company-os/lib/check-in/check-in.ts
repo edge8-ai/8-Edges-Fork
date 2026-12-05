@@ -102,7 +102,7 @@ export function lineFor(
   const item = (c: WorkboardCard): CheckInItem => ({ title: c.title, ...refFor(c) });
   // Blockers read every card of theirs, a card parked in Waiting included,
   // although Doing and Done leave that card out: what a parked card waits on
-  // is still worth saying at the standup (Khoa, 2026-10-27, U.4). The digest,
+  // is still worth saying at the standup (decided 2026-10-27, U.4). The digest,
   // the weekly summary and Due tomorrow say nothing about a Waiting card.
   return {
     name: person.name,
@@ -159,7 +159,7 @@ function bullets(items: string[], empty: string): string {
 }
 
 // Doing, then Blockers, then Done — in that order, and every finished card is
-// still named (Khoa, 2026-09-22).
+// still named (decided 2026-09-22).
 //
 // Done used to come first, so each of the ten person blocks opened with a wall
 // of completed work and what a standup is actually for sat underneath it: on

@@ -59,7 +59,7 @@ export type HelpInput = {
   nextStartsAt: string | null;
   agendaWritten: boolean;
   // How many 1-1s have been held; with none and no date, the first one is the
-  // thing to propose (Khoa, 2026-09-17: "if there is none, that should be shown").
+  // thing to propose (decided 2026-09-17: "if there is none, that should be shown").
   heldCount: number;
 };
 

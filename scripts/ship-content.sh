@@ -130,7 +130,7 @@ git add -A
 if git diff --cached --quiet && [ "$OWN_COMMITS" -gt 0 ]; then
   echo "  nothing new to commit; shipping the existing $OWN_COMMITS commit(s)"
 else
-  git commit --quiet -m "$MSG" -m "Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"
+  git commit --quiet -m "$MSG"
 fi
 if [ "$(git rev-list --count origin/main..HEAD)" -gt 1 ]; then
   echo "  note: $BRANCH carries more than one commit; merge it with --squash so main gets one"
@@ -154,8 +154,6 @@ BODY="$(cat <<EOF
 - [ ] CI green (one run)
 
 <!-- author: ${AUTHOR} -->
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
 EOF
 )"
 URL="$(gh pr create --base main --head "$BRANCH" --title "$MSG" --body "$BODY")"

@@ -9,7 +9,7 @@ import type { NavContribution } from "@/kernel/shell/nav";
 //
 // Two rows the admin has are missing, and both are missing because the surface
 // does not have them rather than because the hub is a cut-down admin. TIMELINE
-// is off for /team by Khoa's decision of 2026-09-17 (workboard-surface.ts: the
+// is off for /team by the decision of 2026-09-17 (workboard-surface.ts: the
 // hub is where you work this week rather than look at the quarter), and a view
 // the codec refuses would be a row that navigates to the board. FLOW and
 // DOMAINS have no /team route at all — the pages are admin-only — and a row

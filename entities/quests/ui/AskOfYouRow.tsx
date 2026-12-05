@@ -3,7 +3,7 @@
 // One ask made of the reader (AK.2; the approved prototype's Waiting on you and
 // Open to anyone rows). Answer opens a text box, and a link fits in it. Answer
 // is the only move: an ask on Waiting on you is required, and a required ask is
-// a task that cannot be declined (Khoa, 17 November 2026; standing.ts has no
+// a task that cannot be declined (decided 17 November 2026; standing.ts has no
 // decline move since AK.12),
 // while leaving an ask open to anyone unanswered is no mark at all. A required
 // ask that closed before the reader answered it keeps Answer late, and the

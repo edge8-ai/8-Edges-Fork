@@ -39,7 +39,7 @@ export function isInProgressLane(name: string): boolean {
 /**
  * Whether a lane is the one a card is parked in while it waits on someone
  * outside the team. The board digest, the weekly summary and Due tomorrow say
- * nothing about a card there (U.4, Khoa 2026-10-27): it was put there to stop
+ * nothing about a card there (U.4, 2026-10-27): it was put there to stop
  * asking about it. The daily check-in leaves it out of Doing and Done but still
  * names its blockers, because what a parked card waits on is standup news. A
  * name match for the same reason as isInProgressLane; every board calls the

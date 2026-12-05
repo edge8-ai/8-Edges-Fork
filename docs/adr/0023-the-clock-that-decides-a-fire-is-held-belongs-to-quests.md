@@ -3,7 +3,7 @@
 Date: 2026-10-28. Status: accepted.
 
 Records the S9 + S10 design review of 28 October 2026 (architecture backlog pass 1028), confirmed by
-Khoa. Vocabulary: **Held fire** in `entities/quests/GLOSSARY.md`, **Act** in
+the owner. Vocabulary: **Held fire** in `entities/quests/GLOSSARY.md`, **Act** in
 `entities/ladders/GLOSSARY.md`. Cards A.75, A.76, A.77.
 
 ## Context

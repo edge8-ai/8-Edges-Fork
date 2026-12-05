@@ -59,7 +59,7 @@
 /* ---------- turn-in and hand-back composer ---------- */
 
 /* ---------- the tavern board ---------- */
-/* The type on one line and the due line under it (QS.11, Khoa's fix): side by
+/* The type on one line and the due line under it (QS.11 fix): side by
    side they wrapped into four ragged lines on a narrow card. Both views. */
 .qs-standing { margin-left: auto; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
 .qs-standing--called, .qs-standing--accepted { background: var(--color-info-bg); color: var(--color-info-ink); }
@@ -86,7 +86,7 @@
    A bounty grows the kernel's plant (kernel/ui/Sprout, My Week's) as the people
    asked answer, beside a growth bar; nothing loses HP and nothing wilts. Each
    plant sits in one box with its pot on the line of its bar, so a bloom, a
-   sprout and a seed read as one row of pots (Khoa's fix on the three-part card). */
+   sprout and a seed read as one row of pots (the fix on the three-part card). */
 
 /* ---------- the Lore (QS.4; prototype version 10, section 4) ----------
    Spark's learnings, a one-line composer above them, and Will try on each.

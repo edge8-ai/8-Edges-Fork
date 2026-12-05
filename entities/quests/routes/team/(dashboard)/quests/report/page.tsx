@@ -1,5 +1,5 @@
 // /team/quests/report (QS.3b; ADR 0020): who missed a Bounty, opened from the
-// Team sidebar under Quests, as Khoa chose on 2026-10-28. It is the Admin
+// Team sidebar under Quests, as decided on 2026-10-28. It is the Admin
 // view's report (/admin/talent/quests) for the managers who cannot enter the
 // Admin view: only admins hold surface.admin, and before this page a manager
 // could reach the report only by asking Claude. The rule of who appears lives

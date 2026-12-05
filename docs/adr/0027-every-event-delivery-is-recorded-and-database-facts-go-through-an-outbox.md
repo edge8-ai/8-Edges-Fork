@@ -156,7 +156,7 @@ retry:
   (W44: its only effect is a notification, so it takes Notifications' choice), Quests'
   messages, and Notifications by choice.
 - **The bus table** in `entities.md` is generated from the catalogue (`npm run gen:bus-table`).
-- **Where the drain and the watchdog live**: Khoa chose a routine the kernel declares
+- **Where the drain and the watchdog live**: the choice is a routine the kernel declares
   (2026-11-01, A.86). `kernel/events/crons/event-outbox.ts` drains every five minutes and
   `kernel/events/crons/event-deliveries.ts` runs Z.15.7 daily. `scripts/gen-app-mounts.mjs` and
   `scripts/gen-deployment.mjs` mount, schedule and register a routine under `kernel/<pkg>/crons/`

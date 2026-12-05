@@ -4,7 +4,7 @@
 // 1-1 job, crons/coaching-lark-pickup.ts at 22:00 Vietnam, after Dave's pickup
 // has filed the connected coaches' own recordings (lark-pickup.ts).
 //
-// Khoa's rule, 2026-10-08: "only check if there is a meeting link not loaded.
+// The rule, decided 2026-10-08: "only check if there is a meeting link not loaded.
 // If there is no meeting link, or the meeting link is already loaded, no need
 // to check at all." So:
 //   - the link is the row's minutes_token. No live 1-1's meeting row has ever

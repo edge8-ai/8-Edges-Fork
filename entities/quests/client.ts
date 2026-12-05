@@ -8,6 +8,6 @@
 export { teamNav } from "./ui/team-nav";
 // The Asks page (AK.2, ADR 0036), which replaced the Quests page (AK.4).
 export { AsksView } from "./ui/AsksView";
-// The game style switch (QS.11), which My Profile also offers (LD.6, Khoa
+// The game style switch (QS.11), which My Profile also offers (LD.6,
 // 2026-10-22): one component, so the two places cannot drift apart.
 export { GameStyleSwitch } from "./ui/GameStyleSwitch";

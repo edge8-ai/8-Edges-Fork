@@ -122,7 +122,7 @@ describe("buildAccess", () => {
 });
 
 describe("buildAccess for a Super Admin", () => {
-  // Khoa, 2026-10-29: a Super Admin may act as anything. Every atom the
+  // Decided 2026-10-29: a Super Admin may act as anything. Every atom the
   // deployment installs is theirs at every reach, so a new entity's pages open
   // to them without anyone adding its atoms to a bundle.
   const atom = (owner: string) => ({ owner, sentence: "x", holders: [] });

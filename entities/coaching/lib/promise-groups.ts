@@ -6,7 +6,7 @@ import type { CommitmentStatus } from "./types";
 // the employee promised into one read-only column, so a stuck promise did not
 // read as stuck and a kept one looked open. In a 1-1 those three states are
 // the conversation — what is stuck is the first thing to ask about — so they
-// are what the coach sees first. Khoa's pick, 2026-10-06.
+// are what the coach sees first. Picked 2026-10-06.
 
 type PromiseRow = {
   id: string;

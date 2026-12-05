@@ -11,7 +11,7 @@ import { ItemDocuments } from "./ItemDocuments";
 import { RemoveItem } from "./RemoveItem";
 import { refileOwnDocument, unjoinOwnDocument, updateOwnItemAmounts } from "../actions";
 
-// Edit for a receipt whose files were read (RB.26, Khoa 2026-11-06: "the only
+// Edit for a receipt whose files were read (RB.26, 2026-11-06: "the only
 // thing they can change is the numbers"). It holds the amounts, what each file
 // is, the files and the row's actions, and nothing else: seller, date and
 // category come from the files. The amount on the receipt in its currency, and

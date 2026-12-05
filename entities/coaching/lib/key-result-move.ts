@@ -2,7 +2,7 @@
 // coach (K.43). The rung above the goal is the reason the goal exists, so when
 // the company number moves the member should see the move, not just the number.
 //
-// There is no "last seen" table and Khoa's decision of 2026-09-17 was that
+// There is no "last seen" table and the decision of 2026-09-17 was that
 // there will not be one: the comparison point is the member's last held 1-1,
 // and the value the key result had then is recovered from the kernel audit
 // trail. Two readings, in this order:

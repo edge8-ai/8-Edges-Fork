@@ -306,7 +306,7 @@ export async function getRosterCandidates(actor: TeamActor): Promise<RosterCandi
 }
 
 // No first date here: a day the coach types at add time is not a 1-1 the member
-// agreed to (Khoa, 2026-09-17), and the first one is booked or proposed from
+// agreed to (decided 2026-09-17), and the first one is booked or proposed from
 // the row (K.32, ADR-0010).
 export async function coachAddToRoster(actor: TeamActor, teamMemberId: string): Promise<Result> {
   if (!(await canManageRoster(actor))) return { ok: false, error: "Not allowed." };

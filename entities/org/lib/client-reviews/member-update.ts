@@ -14,7 +14,7 @@ export type MemberUpdateWindow = { dueDate: string | null; today: string };
 
 /**
  * Whether the member may still update the part they already sent (CR.6,
- * Khoa, 2026-11-19). It stays theirs until the first of: the due day is over,
+ * 2026-11-19). It stays theirs until the first of: the due day is over,
  * their client manager sends their part, the review is released, the cycle
  * closes, or they are withdrawn. With no due date only the others end it.
  *
@@ -24,7 +24,7 @@ export type MemberUpdateWindow = { dueDate: string | null; today: string };
  * A member who has not sent yet is `canStillEditPart`'s case, not this one.
  *
  * Once the client manager sends, this says no, and the member page drops its
- * Update button: a member can infer the manager has sent. Khoa accepted that
+ * Update button: a member can infer the manager has sent. That was accepted
  * on the CR.6 prototype rather than let a rated answer change.
  */
 export function canMemberUpdateSentPart(facts: ClientReviewFacts, window: MemberUpdateWindow): boolean {

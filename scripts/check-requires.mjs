@@ -215,7 +215,7 @@ function main() {
 
   if (process.argv.includes("--write-surface-baseline")) {
     // Written once, when a surface is flagged; after that it only shrinks, so
-    // a write that would add an entry is refused (ADR 0025; Khoa, 2026-11-01).
+    // a write that would add an entry is refused (ADR 0025; decided 2026-11-01).
     const file = path.join(root, SURFACE_BASELINE);
     const next = currentSurfaceBaseline(root, manifest);
     if (fs.existsSync(file)) {

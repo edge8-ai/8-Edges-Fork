@@ -297,7 +297,7 @@ describe("?attention=, the cards that need it", () => {
   });
 });
 
-// W.166, Khoa 2026-10-05: "Filter should always default to the logged-in
+// W.166, 2026-10-05: "Filter should always default to the logged-in
 // user". The Workboard pages hand the codec the viewer as the default
 // assignee; every other surface hands it nothing and keeps its old behaviour.
 describe("the signed-in person as the default assignee (W.166)", () => {

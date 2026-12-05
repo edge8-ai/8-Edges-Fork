@@ -5,7 +5,7 @@
 // were never asked for, and the stamps W.161 wrote carry the owner-less key.
 //
 // It is a bulk write in effect (every answered request stamps a card), so by
-// CLAUDE.md it runs only after Khoa has said yes in chat. Nothing calls it: no
+// CLAUDE.md it runs only after the owner has said yes in chat. Nothing calls it: no
 // cron, no page load, no button. It is exported from the boards door so an
 // admin session can call it by hand, a batch at a time.
 import { requirePermission } from "@/kernel/identity/access-request";

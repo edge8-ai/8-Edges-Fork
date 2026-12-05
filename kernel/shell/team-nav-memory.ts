@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from "react";
 
 // Which sidebar groups a person opened or closed by hand, kept in this browser
-// (TH.5). Khoa chose per device on 2026-10-11: no table and no write on every
+// (TH.5). Per device was chosen on 2026-10-11: no table and no write on every
 // click, and a phone and a laptop may reasonably want different sidebars.
 //
 // Keys are a group's label ("Me") or a group and subsection ("Revenue/CRM").

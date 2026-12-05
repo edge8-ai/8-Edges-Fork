@@ -134,7 +134,7 @@ export function cameBackFor(
     items.push({ ideaId: b.ideaId, title: idea.title, who: [b.name], line: "built on", quote: b.body, at: b.createdAt });
   }
   // A teammate taking a spark on, and the card landing, are the two answers
-  // worth most (ID.2.8): "Khoa picked up …", then "… shipped". A card set aside
+  // worth most (ID.2.8): "Alex picked up …", then "… shipped". A card set aside
   // says nothing, and nor does a spark its author picked up themselves.
   for (const c of cards) {
     const idea = mine.get(c.ideaId);

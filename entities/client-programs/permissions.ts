@@ -12,7 +12,7 @@ export const permissions: EntityPermissions = {
     // scope all for Admin and the Client status approver role). Since Z.12.1
     // nothing is released: the account owner shares the draft themselves, so
     // status-release keeps its key (the access rows name it) and now means
-    // editing the draft and drafting it again. Since Z.12.2 (Khoa, 9 Oct 2026)
+    // editing the draft and drafting it again. Since Z.12.2 (9 Oct 2026)
     // the client's own team holds both at scope clients: the account owner
     // opens the Weekly status page of each client whose team they are on, and
     // of no other, as a dashboard to read. Nothing notifies anyone of a draft.

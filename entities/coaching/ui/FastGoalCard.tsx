@@ -18,7 +18,7 @@ import { GoalLetter } from "./GoalLetter";
 
 // One FAST goal as a card (K.62). The tab used to be the admin skin — a blue
 // chip, a measure line in muted grey, an Edit/Delete row and the discussion in
-// a separate block further down — and Khoa's verdict was that the method the
+// a separate block further down — and the review's verdict was that the method the
 // goal is built on could not be read off the screen at all.
 //
 // So the card IS the method. One dominant element (UX rule: typography & spacing,

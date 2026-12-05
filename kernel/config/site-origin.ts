@@ -10,7 +10,7 @@ import { headers } from "next/headers";
 // NEVER import from a client component.
 //
 // Async since Next 16 removed synchronous headers() (B.18.3). Six crons call it
-// too; Khoa chose on 2026-10-02 to have them await it rather than read only the
+// too; it was decided on 2026-10-02 to have them await it rather than read only the
 // configured origin, so a cron run from a custom host keeps building links on
 // that host.
 export async function getSiteOrigin(): Promise<string> {

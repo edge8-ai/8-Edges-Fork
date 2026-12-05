@@ -1,7 +1,7 @@
 // HTT's PR sync stated what it stored; this stamps the title and state of each
 // PR on the cards that link it (W.161). Boards is portable and HTT internal, so
-// Boards may not read htt.pull_requests: the fact on the bus is the seam Khoa
-// chose (2026-10-05), and on a deployment without HTT nothing is ever stamped.
+// Boards may not read htt.pull_requests: the fact on the bus is the seam
+// chosen (2026-10-05), and on a deployment without HTT nothing is ever stamped.
 //
 // The other direction runs on the bus too (F8). HTT re-states only the PRs
 // that changed since its last sync, so a card linked to a PR that had already

@@ -12,7 +12,7 @@ import type { SortId } from "./workboard-filter-params";
  * No third thing, and in particular no figure. It briefly carried a Human
  * Token subtotal, then the card count in words, and both were cut: the sum
  * was a figure nobody acts on, and the count is already in the column header
- * a few hundred pixels above (Khoa, 2026-09-20). The `cardCount` prop below
+ * a few hundred pixels above (decided 2026-09-20). The `cardCount` prop below
  * is not printed anywhere — it is how quick-add knows its refresh landed.
  *
  * The way in is a title field on a single board and a button everywhere else

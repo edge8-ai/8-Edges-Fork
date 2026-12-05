@@ -17,7 +17,7 @@ function shareOfWay(value: number, start: number, target: number | null): number
   return (value - start) / (target - start);
 }
 
-// A goal has exactly two moments (Khoa, 2026-09-17): half the way and the whole
+// A goal has exactly two moments (decided 2026-09-17): half the way and the whole
 // way. Half is the one this rule has to find, because unlike the target it is
 // not a number anyone typed — it is a line the bump crossed. It is a crossing,
 // not a state: the bump that takes 90 to 110 of 200 says "Halfway", and every

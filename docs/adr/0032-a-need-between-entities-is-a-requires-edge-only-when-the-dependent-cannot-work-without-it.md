@@ -80,7 +80,7 @@ one.
   two lookups move. The first measurement after those changes is what `minimal.json` closes over.
 - `crm → billing` is mixed. The panels become slots, and affiliate redemption is decided on its
   card.
-- Khoa decided on 2026-10-29 that the Human Tokens model is an Edge8 overlay (ADR 0031,
+- It was decided on 2026-10-29 that the Human Tokens model is an Edge8 overlay (ADR 0031,
   "Decided"). So the band is not the only `htt` slot. crm's token and hours admin and the Team
   hub's hours and PR story become `htt` slots too.
 - The `portal → htt` exception in `check-requires.mjs` closes when the band becomes a slot. That

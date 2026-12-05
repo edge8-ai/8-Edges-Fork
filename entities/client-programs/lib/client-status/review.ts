@@ -13,7 +13,7 @@ import { statusTitle, weekLabel } from "./week";
 // page reads (Z.12, spec §3 and §11; Z.12.1). The guarded server actions call
 // these; nothing here guards.
 //
-// The draft is the account owner's (Khoa, 9 Oct 2026): they read it on the
+// The draft is the account owner's (decided 9 Oct 2026): they read it on the
 // client's Weekly status page, edit it, and share it with the client
 // themselves. Nothing here opens an approval, asks anyone to decide, or
 // releases the page anywhere.

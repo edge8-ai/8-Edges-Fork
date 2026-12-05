@@ -57,7 +57,7 @@ export * from "./ui/InvoicesPanel";
 export type { HubInvoice } from "./lib/hub-invoice";
 
 // QuickBooks: the client and invoice raising, which moved here from company-os
-// with client invoicing (ADR 0025; Khoa, 2026-11-01). Finance owns the
+// with client invoicing (ADR 0025; decided 2026-11-01). Finance owns the
 // connection (qbo_connection) and the invoices ledger these write; company-os's
 // syncs, crons and Settings → QuickBooks call them through this door, and so do
 // work-request billing and a signed agreement's invoice.

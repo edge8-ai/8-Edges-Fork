@@ -10,7 +10,7 @@
 //      bodies reach other doors and it gains no `requires` edge through them;
 //      the one named exception is a privacy funnel, listed with its reason (here)
 //
-// Rules 3 and 4 are ratchets (Khoa, 2026-11-01): what team exported and imported
+// Rules 3 and 4 are ratchets (decided 2026-11-01): what team exported and imported
 // when it was flagged is listed in scripts/surface-baseline.json, which only
 // shrinks. A new export or import fails; an entry that no longer happens fails
 // as stale, so the list is cut as each cluster moves to its owner. The funnel

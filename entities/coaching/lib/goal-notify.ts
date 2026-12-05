@@ -5,7 +5,7 @@
 //
 // No Lark post: the only coaching webhook (LARK_COACHING_WEBHOOK_URL) is the
 // AIO Labz Coaching chat, an external programme, and a member's goal edit is
-// internal 1-1 coaching. Khoa, 2026-09-17.
+// internal 1-1 coaching. Decided 2026-09-17.
 //
 // The notice goes the other way for each side of the pair: a member editing
 // their own goal tells their manager, and a coach, manager or admin editing

@@ -4,7 +4,7 @@ import type { Card } from "./board-view-types";
 import { buildCalendar } from "./workboard-calendar";
 import { WorkboardCalendarMonth } from "./WorkboardCalendarMonth";
 
-// W.175. The month Khoa chose over removing it: the cards on their days, at
+// W.175. The month chosen over removing it: the cards on their days, at
 // most three to a day, and the pane beside it as the full list. Invented
 // names: the public fork receives test files too.
 

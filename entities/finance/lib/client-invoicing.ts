@@ -5,7 +5,7 @@ import { createQboInvoice, sendQboInvoice, type QboInvoice } from "./qbo-invoice
 
 // Invoice a client company for hours of work: the QuickBooks invoice, the
 // mirror row in the synced `invoices` ledger, and the client email QBO sends.
-// Finance owns it (ADR 0025; Khoa, 2026-11-01): it writes finance's invoices,
+// Finance owns it (ADR 0025; decided 2026-11-01): it writes finance's invoices,
 // and both work-request billing (entities/work-requests/lib/work-billing.ts) and
 // a signed agreement's fee (entities/portal/lib/agreements.ts) raise through it.
 // Nothing here knows what a work request is: the caller passes a company, hours

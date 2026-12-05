@@ -145,7 +145,7 @@ export async function managerReplaced(cycleId: string, previousPersonId: string 
  * withdrawn (withdrawCycleMember). While they still review someone in the
  * cycle, their link stays live. Once they review nobody still in it, the link
  * is cancelled outright and their forms get new tokens, the same writes as
- * cancelManagerLink (Khoa's ruling 4, 2026-11-17), so a link left with nobody
+ * cancelManagerLink (ruling 4, 2026-11-17), so a link left with nobody
  * on it opens nothing. The row stays, since the withdrawn member's row still
  * names them.
  */

@@ -22,8 +22,8 @@ type SortKey = "title" | "client" | "assignee" | "priority" | "sprint" | "tokens
  * It began as a table of forms: every row carried five selects and a date
  * input, so a surface that is read a hundred times for every edit wore the
  * chrome of an edit on every cell, and a card with no due date printed
- * "dd/mm/yyyy" where a fact belongs. Khoa set it beside ClickUp on
- * 2026-09-22, called it funky, and picked the "quiet table" prototype.
+ * "dd/mm/yyyy" where a fact belongs. Set beside ClickUp on
+ * 2026-09-22, it read as funky, and the owner picked the "quiet table" prototype.
  *
  * So: the rows are grouped by lane, and each group's head carries the lane's
  * own status badge — the same `wb-col-badge` the board's column heads gained

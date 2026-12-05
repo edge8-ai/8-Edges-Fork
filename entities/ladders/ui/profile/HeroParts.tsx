@@ -2,7 +2,7 @@
 // LD.10 on the canvas approved 28 Oct 2026). Drawn from values; the owner's
 // Customise passes the handlers, a teammate's page passes none, and then
 // nothing here is a control. The banner scenes LD.6 drew behind the hero went
-// with LD.10: Khoa found the bright meadow behind a dark plaque over a white
+// with LD.10: a review found the bright meadow behind a dark plaque over a white
 // page hard to look at, and the game screen is one dark ground.
 import { DISPLAY_CASE_HOLDS, type StatKey } from "../../lib/display-choices";
 import type { FoundBadge } from "./case-choices";

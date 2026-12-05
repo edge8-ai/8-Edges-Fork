@@ -112,7 +112,7 @@ function declarationErrors(root, slot, entity, portability) {
  * each name once.
  *
  * `included`, when given, is the deployment's installed entities. An internal
- * provider the deployment does not install is then not read at all: Khoa
+ * provider the deployment does not install is then not read at all: it was
  * decided on 2026-10-29 that an internal provider declares its slots in its
  * own slots.ts like any other ("in the entity", ADR 0026), and that a
  * deployment without it (the public fork, minimal) never reads that file, so

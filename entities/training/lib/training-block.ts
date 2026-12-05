@@ -1,4 +1,4 @@
-// The training block at the top of My Training (TR.12, the canvas Khoa approved
+// The training block at the top of My Training (TR.12, the canvas approved
 // on 2026-11-03): the member's last eight weeks as columns of capsules, their
 // own usual week behind them, the goal they set, and a shelf of firsts and
 // certificates. Pure: the page reads the rows and hands them here, so every

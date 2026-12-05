@@ -51,7 +51,7 @@ export function MyCommitments({
 
   // A dropped card shows in its new column at once. Without this the board
   // drew the card back where it came from until the write and the page's
-  // revalidation came round, then jumped it — the lag Khoa felt on 2026-09-17.
+  // revalidation came round, then jumped it — the lag seen on 2026-09-17.
   // useOptimistic reverts on its own when the transition ends, so a failed
   // write puts the card back without a second code path.
   const [shown, showChange] = useOptimistic(

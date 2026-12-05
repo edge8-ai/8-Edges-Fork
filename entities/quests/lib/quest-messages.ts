@@ -43,7 +43,7 @@
 // still ADR 0020 territory: the ledger is read only by Settings -> Agents,
 // which is an admin's (company-os.agents), the assistant's query_database
 // refuses it and audit_log alike, and no other surface may read these keys.
-// A summon is not private: being asked is not a secret. Khoa confirmed on
+// A summon is not private: being asked is not a secret. It was confirmed on
 // 2026-10-28 that the reminder stays off the CRM timeline, which is a client's
 // contact history, not a place for staff reminders. On the same day he dropped
 // the asker's daily nudge as overkill (QS.2b), so an asker hears of an answer
@@ -123,7 +123,7 @@ export async function sendCalled(e: EventPayload<"quest.called">): Promise<void>
 /**
  * A required ask is due after this working day: each person the clock claimed a reminder for gets one private Lark message.
  *
- * Outside working hours nothing is sent and nothing is stored (Khoa, 17
+ * Outside working hours nothing is sent and nothing is stored (decided 17
  * November 2026, from the boundary review on PR #2667). The router would hold
  * the reminder in company_os.notification_queue under the person's address
  * until 09:00, and that row would be a stored record of who was still out,

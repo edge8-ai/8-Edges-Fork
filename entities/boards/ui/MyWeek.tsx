@@ -3,7 +3,7 @@
 //
 // WHY IT LOOKS LIKE THIS. Until W.169 the page was four figure boxes, a bar
 // chart, and a section for every day of the sprint — 178 open rows for its
-// heaviest reader, and nothing saying what to do first. On 2026-10-06 Khoa
+// heaviest reader, and nothing saying what to do first. On 2026-10-06 the owner
 // chose the "Reading column" from three prototype layouts (branch
 // prototype/my-week-w169), backed by two research passes on how work tools and
 // planners lay out a personal week (agenda buckets, not a seven-day grid) and a

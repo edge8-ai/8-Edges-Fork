@@ -9,7 +9,7 @@
 //
 // Public holidays are not known here yet (v1): a holiday weekday counts as a
 // working day. The working window is org-level configuration in code; there is
-// no per-person setting, which would need a design Khoa approves first.
+// no per-person setting, which would need an approved design first.
 
 import { addDays, isWeekend, zonedClock, zonedInstant } from "@/kernel/config/dates";
 

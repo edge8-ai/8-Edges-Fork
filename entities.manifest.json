@@ -355,7 +355,7 @@
       "target": "entities/hiring",
       "portability": "portable",
       "requires": {
-        "org": { "kind": "enrichment", "why": "The AI panelist scores against org's core values. ADR 0032 calls it a lookup that moves; moving the read breaks the table-ownership rule, so it waits on Khoa." }
+        "org": { "kind": "enrichment", "why": "The AI panelist scores against org's core values. ADR 0032 calls it a lookup that moves; moving the read breaks the table-ownership rule, so it waits on the owner's decision." }
       },
       "current": [
         "entities/hiring"
@@ -433,7 +433,7 @@
       "target": "entities/crm",
       "portability": "portable",
       "requires": {
-        "billing": { "kind": "hard", "why": "Affiliate commissions and their redemption are settled in billing. The contact page's orders and bookings are a slot (ADR 0032); redemption waits on Khoa." },
+        "billing": { "kind": "hard", "why": "Affiliate commissions and their redemption are settled in billing. The contact page's orders and bookings are a slot (ADR 0032); redemption waits on the owner's decision." },
         "boards": { "kind": "hard", "why": "crm files a meeting's agreed actions as cards through boards' filer, and drafts a sprint brief on a board's sprint (ADR 0032 reversed boards → crm)." },
         "client-programs": { "kind": "hard", "why": "Agreements and company documents are stored in the client-programs document store." },
         "company-os": { "kind": "hard", "why": "Granting a portal role goes through company-os (ADR 0032's own example of a hard need)." },

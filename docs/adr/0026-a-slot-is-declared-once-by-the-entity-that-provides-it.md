@@ -1,6 +1,6 @@
 # ADR 0026 — A page shows another entity's work through a slot, and a slot is declared once, by its provider
 
-Date: 2026-10-28, revised 2026-10-29. Status: proposed. Khoa decided on 2026-10-29 where an
+Date: 2026-10-28, revised 2026-10-29. Status: proposed. It was decided on 2026-10-29 where an
 internal provider declares its slots (see "Decided").
 
 This ADR records the slot mechanism, which no ADR describes, and changes where a slot is
@@ -133,7 +133,7 @@ entity at a time.
 
 ## Decided
 
-Khoa decided on 2026-10-29 where an **internal** provider's slots are declared: **in the
+It was decided on 2026-10-29 where an **internal** provider's slots are declared: **in the
 entity**, like any other provider's. The question was open because `htt`, the first internal
 provider (ADR 0032's Human Tokens band), is absent from the public fork, so a declaration in its
 folder goes with it.

@@ -27,7 +27,7 @@ export const permissions: EntityPermissions = {
     "org.company": "admin",
     "org.legal-entities": "super-admin",
     // The Accountant keeps the registration details current, as Vietnamese law
-    // asks (Khoa, 2026-10-08); adding an entity or changing its name stays
+    // asks (decided 2026-10-08); adding an entity or changing its name stays
     // org.legal-entities, the Super Admin's.
     "org.legal-registration": "super-admin, finance, accountant",
     "org.operations": "admin",

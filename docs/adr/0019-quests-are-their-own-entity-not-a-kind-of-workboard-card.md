@@ -2,16 +2,16 @@
 
 Date: 2026-10-20. Status: accepted.
 
-Records the data-model decision of the Quests design review (20 October 2026), confirmed by Khoa.
+Records the data-model decision of the Quests design review (20 October 2026), confirmed by the owner.
 Vocabulary: `entities/quests/GLOSSARY.md`.
 
 ## Context
 
 Asks made in Lark chat get forgotten: nobody scrolls back to the message that asked them to share
-something by Friday. Khoa and Dave agreed to make such asks assignable to everyone, discoverable
+something by Friday. It was agreed to make such asks assignable to everyone, discoverable
 on a page, and answerable through Claude ("do I have any open quests?"). The obvious build is a
 Workboard card with a new kind: the card already has assignees, a due date, comments, the drawer
-and Claude's card tools. Khoa's first instinct was exactly that ("inherit the card but
+and Claude's card tools. The first instinct was exactly that ("inherit the card but
 polymorph it").
 
 Three facts weigh against it.

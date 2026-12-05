@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 // "How this page works" (K.40): three steps in plain words, each a button into
 // the tab it lives on, shown until the member says Got it and reopenable from
-// a link beside the tabs. Khoa's brief: on opening the page nobody should have
+// a link beside the tabs. The brief: on opening the page nobody should have
 // to guess what to do, where things are, or what the words mean.
 
 const STEPS: { n: string; title: string; body: string; tab: "goals" | "overview" | "my" }[] = [

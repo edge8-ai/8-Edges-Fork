@@ -12,7 +12,7 @@ import { isCalendarDay, isPastDueDate, PAST_DUE_DATE_MESSAGE } from "./due-date"
 // Any change of the date clears the reminder's sent mark in the same write.
 // Clearing it must, since the table refuses a sent mark with no due date
 // (review_cycles_member_reminder_needs_due_date). Moving it to another day
-// does too, so the new date gets its own reminder (Khoa, 2026-11-17).
+// does too, so the new date gets its own reminder (decided 2026-11-17).
 // Setting the date it already has changes nothing, so saving the form twice
 // never sends a second reminder for the same date.
 

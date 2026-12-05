@@ -61,11 +61,11 @@ Training's, and Ladders counts both.
    The spec and AK.2 first made a required ask declinable, to spare a person a Missed they could
    explain. The boundary review on the Asks pull request blocked it: a declined required ask
    would show as *Handed back* beside the person's name on the manager report, while this ADR
-   said a decline left no mark. Khoa ruled on 17 November 2026: "Required ask can not be
+   said a decline left no mark. It was ruled on 17 November 2026: "Required ask can not be
    declined. It's a task, if you missed the deadline, it's recorded and it will affect you." That
-   is the rule ADR 0020 and Khoa's 20 October rulings already held for a required Bounty.
+   is the rule ADR 0020 and the 20 October rulings already held for a required Bounty.
 
-   Since AK.12 (Khoa, 17 November 2026) the model has no hand-back move at all, required or
+   Since AK.12 (17 November 2026) the model has no hand-back move at all, required or
    optional: a party member's one move is the Turn-in, so the refusal above became a type error.
    The *Handed back* rows the Quests page wrote keep their Standing and may still turn in.
 

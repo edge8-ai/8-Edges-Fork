@@ -1,6 +1,6 @@
 // What Home shows of training (TR.1), through the HomeTraining page slot: the
 // certification card exactly as Home has always drawn it, and below it one
-// banner into My Training. Khoa ruled on the canvas (2026-10-11) that the card
+// banner into My Training. It was decided on the canvas (2026-10-11) that the card
 // itself does not change; the banner is the only addition. Like the other page
 // slots it takes the person and reads their record itself, so Home never hands
 // another entity a raw record to parse. A deployment that runs no certification

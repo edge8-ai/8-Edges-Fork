@@ -4,8 +4,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import type { QuestReport, ReportQuestOption } from "@/entities/quests/lib/quest-report";
 
-// The manager report as the Team view draws it (QS.3b; ADR 0020), as Khoa
-// approved its prototype on 2026-10-28, rendered as the server renders it from
+// The manager report as the Team view draws it (QS.3b; ADR 0020), as its
+// prototype was approved 2026-10-28, rendered as the server renders it from
 // a report already shaped. The read and the reach are the Admin view's and are
 // tested there (lib/quest-report.test.ts); what is checked here is the Team
 // drawing: the one quest picker and no person picker, a face beside each name,

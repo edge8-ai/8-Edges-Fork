@@ -126,7 +126,7 @@ describe("the Asks page", () => {
     expect([...order].sort((a, b) => a - b)).toEqual(order);
   });
 
-  // Khoa, 17 November 2026: a required ask is a task and cannot be declined.
+  // Decided 17 November 2026: a required ask is a task and cannot be declined.
   it("offers Answer alone on a required ask made of the reader, as on one open to anyone (AK.9)", async () => {
     scriptTheTeam();
     const html = await render();
@@ -239,7 +239,7 @@ describe("the Asks page's closed asks", () => {
     const order = ["Open to anyone", "Closed in the last two weeks", LATE_ASK, CLOSED_OWN_ASK].map((s) => html.indexOf(s));
     expect(order.every((at) => at >= 0)).toBe(true);
     expect([...order].sort((a, b) => a - b)).toEqual(order);
-    // Khoa, 17 November 2026: "Say it shows late".
+    // Decided 17 November 2026: "Say it shows late".
     expect(html).toContain("You can still answer. It shows as late.");
     expect(html).not.toContain("counts in full");
     expect(html).toContain("Nothing waiting. Nice.");

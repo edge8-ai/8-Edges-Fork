@@ -22,7 +22,7 @@ describe("which views a surface offers", () => {
     expect(viewsFor("team")).toEqual(["board", "list", "calendar"]);
   });
 
-  // Khoa, 2026-09-17, carried through both replacements: a client does not
+  // Decided 2026-09-17, carried through both replacements: a client does not
   // need internal due dates, and the Calendar is a month of exactly those.
   it("keeps the calendar off the portal", () => {
     expect(viewsFor("portal")).toEqual(["board", "list"]);

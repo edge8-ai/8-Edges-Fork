@@ -152,7 +152,7 @@ export function rowActions(state: RowActionState): RowActionBar {
     // The same window the help list uses (AGENDA_LEAD_DAYS), and the same bound
     // at BOTH ends: inside it the agenda is the move; before it the row says
     // nothing is waiting, which is what the week line and the help list already
-    // say about that person (Khoa saw "Write the agenda" on a first 1-1 thirteen
+    // say about that person (a review saw "Write the agenda" on a first 1-1 thirteen
     // days out, 2026-09-17).
     //
     // `away >= 0` is the half this site was missing (K.68). A booking whose day

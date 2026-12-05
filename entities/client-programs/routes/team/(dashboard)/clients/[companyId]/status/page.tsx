@@ -16,7 +16,7 @@ export const metadata = { title: "Weekly status" };
 // Draft again; a stopped report shows its error and Use the plain report.
 // Earlier weeks below.
 //
-// The draft is the account owner's (Khoa, 9 Oct 2026). They read it here, edit
+// The draft is the account owner's (decided 9 Oct 2026). They read it here, edit
 // it, and share it with the client themselves. The page says so, and offers no
 // approval, no release and no share control: nothing here sends the draft
 // anywhere, and nothing about it appears in the Approvals inbox.
@@ -27,7 +27,7 @@ export const metadata = { title: "Weekly status" };
 // atom and reads only the status of this one client; the rest of the hub stays
 // closed to them, and an assigned viewer gets the way back to it.
 //
-// Since Z.12.2 (Khoa, 9 Oct 2026) the client's own team holds the atom at scope
+// Since Z.12.2 (9 Oct 2026) the client's own team holds the atom at scope
 // clients, so holding it is not enough: its reach must cover this company. An
 // Admin's reaches every client; a team member's reaches the clients whose team
 // they are on, and any other client's page is a 404 that reads nothing.

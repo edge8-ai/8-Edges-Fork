@@ -113,7 +113,7 @@ function declaredBundle(bundle: PermissionRegistry["roles"][string] | undefined)
 /**
  * Everyone in the people register who is not archived: team members, clients'
  * portal users and contacts alike, because from the Admin view a Super Admin
- * sees it all (Khoa, 2026-10-07). Who may hold Admin is a rule of the grant
+ * sees it all (decided 2026-10-07). Who may hold Admin is a rule of the grant
  * (kernel/identity/access-grants.ts), not of this list.
  */
 export async function loadAccessPeople(): Promise<AccessPersonOption[]> {

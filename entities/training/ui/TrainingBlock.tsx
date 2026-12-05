@@ -1,6 +1,6 @@
 "use client";
 
-// The training block at the top of My Training (TR.12, the canvas Khoa approved
+// The training block at the top of My Training (TR.12, the canvas approved
 // on 2026-11-03). Eight weeks of capsules (height is length, colour is type,
 // hollow skipped, dashed still to come) over the member's own usual week; the
 // goal they set with one tap, which fills the ring and stamps Block complete;

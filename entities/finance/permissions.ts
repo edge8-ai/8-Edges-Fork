@@ -30,7 +30,7 @@ export const permissions: EntityPermissions = {
   },
   roles: {
     // The accountant pays approved claims from the company account and keeps
-    // the invoices and payroll (Khoa, 2026-10-08; Dave, 2026-10-10). Dave
+    // the invoices and payroll (decided 2026-10-08 and 2026-10-10). Dave
     // checks and approves claims, so the accountant neither checks nor sees
     // every claim (Dave, 2026-10-10): only the payment runs. The accountant
     // works from the Team view like every other team member, so the bundle

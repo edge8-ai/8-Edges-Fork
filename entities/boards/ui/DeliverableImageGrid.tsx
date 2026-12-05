@@ -9,7 +9,7 @@ import { fileMeta } from "./DeliverableRows";
 /**
  * A card's images as the canvas's Content and Phone artboards draw them (W.159):
  * four tiles across, the picture filling each, its name on a small chip at
- * the foot. Khoa chose the grid on 2026-10-26 over the Main artboard's single
+ * the foot. The grid was chosen on 2026-10-26 over the Main artboard's single
  * screenshot row, because the spec says images show as thumbnails and
  * everything else is a named row.
  *

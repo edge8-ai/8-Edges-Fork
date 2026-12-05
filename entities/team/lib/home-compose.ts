@@ -7,7 +7,7 @@ import { shuffle } from "@/kernel/config/shuffle";
 
 /** How many photos the story plays. */
 export const STORY_LENGTH = 9;
-/** The newest photos always open the story, in order (Khoa, 2026-10-09). */
+/** The newest photos always open the story, in order (decided 2026-10-09). */
 const STORY_PINNED = 2;
 
 /**

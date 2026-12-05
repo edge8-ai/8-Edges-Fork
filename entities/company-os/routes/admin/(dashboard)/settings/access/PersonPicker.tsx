@@ -5,7 +5,7 @@ import { foldDiacritics } from "@/kernel/config/fold";
 import type { AccessPersonOption } from "@/entities/company-os/lib/access-screen";
 
 // Settings → Access lists everyone in the people register (about a thousand,
-// clients and contacts included, as Khoa asked on 2026-10-07), so a person is
+// clients and contacts included, as decided on 2026-10-07), so a person is
 // found by typing, not by scrolling: the box narrows the list, the select picks
 // one. As a plain form field (`name`) it posts the chosen person id; with
 // `onChange` it reports it.

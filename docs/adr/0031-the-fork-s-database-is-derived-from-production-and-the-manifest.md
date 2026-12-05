@@ -1,7 +1,7 @@
 # ADR 0031 — The fork's database is a dump of production, filtered by the manifest's portability, upgraded by append-only deltas
 
-Date: 2026-10-28, revised 2026-10-29, amended 2026-11-20. Status: proposed. Khoa decided the
-Human Tokens band on 2026-10-29: it is an Edge8 overlay delivered through slots (see "Decided").
+Date: 2026-10-28, revised 2026-10-29, amended 2026-11-20. Status: proposed. The
+Human Tokens band was decided on 2026-10-29: it is an Edge8 overlay delivered through slots (see "Decided").
 On 2026-11-20 he took the production comparison out of CI and chose a scheduled export workflow
 that proposes each change in a pull request (see "Amended 2026-11-20").
 
@@ -131,7 +131,7 @@ product, or the band is an Edge8 overlay.
 
 ## Decided
 
-Khoa decided on 2026-10-29 that **the Human Tokens model is Edge8's own**, an overlay that
+It was decided on 2026-10-29 that **the Human Tokens model is Edge8's own**, an overlay that
 `htt` provides through slots. It is not a product feature the fork ships.
 
 - `htt` stays internal.
@@ -156,7 +156,7 @@ Khoa decided on 2026-10-29 that **the Human Tokens model is Edge8's own**, an ov
 
 ## Amended 2026-11-20: production is exported by a workflow that opens a pull request
 
-Khoa removed `fork-schema-fresh` from CI on 2026-11-20 (I2.289), on the pull request and on the
+`fork-schema-fresh` was removed from CI on 2026-11-20 (I2.289), on the pull request and on the
 push to main, and replaced it with `.github/workflows/export-fork-schema.yml` (I2.290 chose it,
 I2.292 built it).
 
@@ -186,7 +186,7 @@ I2.292 built it).
   from the version main ships to the newest. That keeps the rule: a delta is append-only once it
   merges, because only then can the sync ship it and a client apply it. Several migrations can
   batch into one delta.
-- **Who merges.** Khoa merges every export pull request by hand; nothing auto-merges it. The
+- **Who merges.** The owner merges every export pull request by hand; nothing auto-merges it. The
   pull request is opened with `GITHUB_TOKEN`, which does not start CI, so the replay inside the
   export job is its check. Opening it needs the repository setting "Allow GitHub Actions to
   create and approve pull requests"; without it the branch is pushed and the run fails saying so.

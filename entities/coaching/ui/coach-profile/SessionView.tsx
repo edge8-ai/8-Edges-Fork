@@ -141,7 +141,7 @@ export function SessionView({
         <CommitmentBoardCard detail={detail} run={run} busy={busy} />
       </section>
 
-      {/* The session's own record, in the open (Khoa, 2026-10-07: nothing
+      {/* The session's own record, in the open (decided 2026-10-07: nothing
           on these pages folds itself away): the recording, the transcript,
           the recap, move and skip. */}
       <MeetingsCard detail={detail} html={html} run={run} busy={busy} view="next" todayIso={todayIso} />

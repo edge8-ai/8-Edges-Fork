@@ -4,7 +4,7 @@ import type { EpicRow } from "@/entities/boards/lib/types";
 
 // W.53. The one rule this page cannot get wrong: epics are BOARD-SCOPED, so two
 // boards that each call a domain "Marketing" are two rows and are never added
-// together. The rest is the re-cut (Khoa, 2026-09-20) — where the open work is,
+// together. The rest is the re-cut (decided 2026-09-20) — where the open work is,
 // and whether it is moving.
 
 const NOW = Date.parse("2026-09-20T00:00:00Z");

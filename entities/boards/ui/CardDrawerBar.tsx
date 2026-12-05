@@ -17,7 +17,7 @@ import { ChipInputPanel } from "./ChipInputPanel";
  * Tokens — each opening a small picker, with an accessible name that says what
  * it is and what pressing it does. They are the facts somebody changes without
  * reading the card, pinned whatever the body is scrolled to. Choosing changes
- * the form; Save writes it (Khoa, 2026-10-05). Read-only draws them as text.
+ * the form; Save writes it (decided 2026-10-05). Read-only draws them as text.
  * Priority and Human Tokens are a pair, one cell of the phone's 2×2 grid.
  */
 export function CardDrawerBar({

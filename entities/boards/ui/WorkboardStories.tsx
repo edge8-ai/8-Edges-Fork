@@ -121,7 +121,7 @@ export function WorkboardStories({
     // Opting in is exactly this: a class only this file writes.
     //
     // It used to carry a density too — `is-comfortable` / `is-compact`, from
-    // W.92.3. Compact was removed in W.103.13 (Khoa: "that compact thing is
+    // W.92.3. Compact was removed in W.103.13 (review: "that compact thing is
     // completely useless"), and it had stopped earning its place anyway: it
     // saved 14% of a card's height by tightening whitespace, and after
     // W.103.12 the whitespace is the point.

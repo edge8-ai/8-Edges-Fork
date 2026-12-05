@@ -4,7 +4,7 @@ import type { WorkboardData } from "@/entities/boards/lib/workboard";
 import type { Form } from "./board-view-types";
 import { CardWhereRows } from "./CardWhereRows";
 
-// W.168, Dave via Khoa 2026-10-06: the client is chosen first, then its board,
+// W.168, Dave 2026-10-06: the client is chosen first, then its board,
 // because sprints and epics belong to a board (W.200: the field reads "Board",
 // not "Brand"). These pin what the drawer asks for, in which order, on a new
 // card and on one that exists.

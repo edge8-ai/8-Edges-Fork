@@ -90,7 +90,7 @@ describe("the resolver against today", () => {
         if (!atom) continue;
         const surface = /^routes\/(admin|team|portal)\//.exec(route.key)![1] as keyof typeof SURFACE_ENTER;
         const resolved = atom === PUBLIC || (access.may(SURFACE_ENTER[surface]) && access.may(atom));
-        // A Super Admin may act as anything (Khoa, 2026-10-29), so every signed-in
+        // A Super Admin may act as anything (decided 2026-10-29), so every signed-in
         // page opens to them whatever today's gates said, but a money duty's.
         if (persona === "super-admin" && !NOT_BY_RANK.has(atom)) {
           if (!resolved) disagreements.push(`${route.appPath} ${persona}: a Super Admin is refused`);

@@ -3,14 +3,14 @@
 Date: 2026-10-20. Status: accepted.
 
 Records decisions Q6, Q15 and Q23–Q27 of the Quests design review (20 October 2026), confirmed by
-Khoa. Read beside ADR 0016, which this differs from on purpose.
+the owner. Read beside ADR 0016, which this differs from on purpose.
 
 ## Context
 
 Dave wants Quests to build a culture of accountability: "if you ask me to do something, I will
-do my best", and people should push each other. Khoa wants a missed Bounty to matter, to the
-person who asked and to the company. Both also ruled out shame: on 13 September Khoa forbade
-per-person metrics, and on 20 October he added "no public shaming by any means".
+do my best", and people should push each other. The owner wants a missed Bounty to matter, to the
+person who asked and to the company. Both also ruled out shame: on 13 September the owner forbade
+per-person metrics, and on 20 October added "no public shaming by any means".
 
 ADR 0016 says training reads are about the programme or about yourself, never one person for
 someone else. A Missed is information about one person. Quests shows it to others anyway, so
@@ -31,7 +31,7 @@ honest only while nobody reads it against its author; a request has no such hone
 - **A Giver who is a manager sees everyone who missed their own Bounty.** A Giver who is not a
   manager sees only what the party sees, so posting a Bounty to everyone is never a way to find
   out who stays quiet.
-- **Amended 2026-10-20 (QS.10, Khoa):** the same manager Giver also sees everyone they called
+- **Amended 2026-10-20 (QS.10):** the same manager Giver also sees everyone they called
   while the Bounty is still open, lit once they have turned in. A required Bounty is an ask the
   Giver is entitled to follow up, and "who have I asked?" was the first thing missing on the live
   page. A Giver who is not a manager sees how many they called and the lit portraits, no more.
@@ -49,5 +49,5 @@ honest only while nobody reads it against its author; a request has no such hone
 
 ## What would reopen it
 
-A decision by Khoa that answering Bounties is part of a role's job, told to the people in that
+An owner's decision that answering Bounties is part of a role's job, told to the people in that
 role in advance. That would be its own attributed record, not a relaxation of the per-quest rule.

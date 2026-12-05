@@ -138,7 +138,7 @@ export function WorkboardCard({
       {/* ONE meta line, which never wraps (W.160, the canvas): the date, the
           priority, the Human Tokens, the subtasks, then the client and the
           avatar at the far end. Comments, the cards waiting on this one and
-          the build summary left the face (Khoa, 2026-10-05): each is in the
+          the build summary left the face (decided 2026-10-05): each is in the
           drawer, and the face is for scanning a lane. A closed card keeps
           what happened to it and its people; priority and size are past. The
           same facts on every surface (WB-01): one that can edit the date and

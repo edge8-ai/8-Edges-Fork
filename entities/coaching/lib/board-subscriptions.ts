@@ -17,7 +17,7 @@ import { SUBJECT_COMMITMENT } from "@/entities/boards";
 // coaching commitment was kept. Never the reverse, and never the status.
 //
 // This used to write `status: "completed"` and close the commitment outright.
-// Khoa stopped that on 2026-09-18: the commitment board is where a person keeps
+// That was stopped on 2026-09-18: the commitment board is where a person keeps
 // their own word, and a promise the system ticks off on their behalf is not a
 // promise they kept — it is a work tracker wearing the word "growth". The card
 // is evidence; the owner of the promise is the only one who may act on it.

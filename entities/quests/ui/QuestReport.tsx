@@ -1,5 +1,5 @@
-// The manager report as the Admin view draws it (QS.3; ADR 0020), as Khoa
-// approved it on 2026-10-27: a quest picker with the Bounty's facts beside it,
+// The manager report as the Admin view draws it (QS.3; ADR 0020), as
+// approved 2026-10-27: a quest picker with the Bounty's facts beside it,
 // then one row per person the reader reaches on that one Bounty with their
 // Standing on each head as a pill, and a footnote on what lifts a Missed. It is
 // a plain, dense admin table, because the admin surface is corporate and the

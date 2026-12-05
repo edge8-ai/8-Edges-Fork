@@ -40,7 +40,7 @@ const SHOWN = 3;
 // One title in a section. `href` opens the item itself; `place` is the hub
 // page that lists it. Items filed under an archived AI Program are not
 // entries at all: no hub page shows them, so they are neither listed nor
-// counted (Khoa, 2026-10-07), and a client whose only work sits under an
+// counted (decided 2026-10-07), and a client whose only work sits under an
 // archived program is quiet.
 export type DigestEntry = {
   id: string;
@@ -158,7 +158,7 @@ export async function getClientDigests(actor: TeamActor): Promise<ClientDigest[]
 
     const lastMeeting = lastMeetings.get(company.id) ?? null;
     // Quiet means nothing is planned or happening: nothing waiting on the
-    // client, nothing moved this week, nothing set to Now (Khoa, 2026-10-06).
+    // client, nothing moved this week, nothing set to Now (decided 2026-10-06).
     // Planned work that has stopped moving is a stall, and a stall keeps its
     // full card; a meeting neither makes a client active nor quiet.
     const quiet = waiting.length === 0 && moved.length === 0 && now.length === 0;

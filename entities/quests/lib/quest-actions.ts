@@ -200,7 +200,7 @@ export async function turnIn(questId: string, headId: string, input: { text: str
 
 // There is no hand-back action (AK.9), and since AK.12 no hand-back move in
 // standing.ts either. The Asks page was the action's last caller, and it offers
-// no decline: a required ask is a task that cannot be declined (Khoa,
+// no decline: a required ask is a task that cannot be declined (decided
 // 17 November 2026), and an ask open to anyone needs no answer at all. The
 // Handed back rows the Quests page wrote keep their Standing, and decide still
 // takes a Turn-in from them.

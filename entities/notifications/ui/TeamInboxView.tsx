@@ -49,7 +49,7 @@ export function TeamInboxView({
   initialPart = "all",
 }: {
   inbox: TeamInbox;
-  /** "Good evening, Khoa", worded on the server by the Saigon clock. */
+  /** "Good evening, Alex", worded on the server by the Saigon clock. */
   hello: string;
   prefs: InboxPref[];
   larkEcho: boolean;

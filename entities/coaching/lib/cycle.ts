@@ -294,7 +294,7 @@ export async function sendPrepDigests(
     const dates = [...new Set(items.map((i) => i.date))];
     const when = dates.length === 1 ? ` for ${dates[0]}` : "";
     // A count never sits next to "1-1": "1 1-1 prep ready" read as "11-1"
-    // (Khoa, 2026-09-17). One prep names the person; several count the preps.
+    // (decided 2026-09-17). One prep names the person; several count the preps.
     const subject =
       count === 1
         ? `The prep for your 1-1 with ${items[0].member} on ${items[0].date} is ready`

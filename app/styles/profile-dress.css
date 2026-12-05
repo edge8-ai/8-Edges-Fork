@@ -1,11 +1,11 @@
-/* The dressed profile (LD.6, redrawn LD.10 on the design canvas Khoa approved
+/* The dressed profile (LD.6, redrawn LD.10 on the design canvas approved
    on 28 Oct 2026): one dark game screen, the player card, the ranked ladders,
    the showcase and the stats, the tabs under them, and the postcard view the
    page becomes with the game style off. Drawn by entities/ladders/ui/profile/
    for /team/profile and /team/directory/[id].
 
    The ground is still on purpose. LD.6 drew an SVG scene under buttons with a
-   backdrop blur and moved its plaque at phone width; Khoa found the page laggy
+   backdrop blur and moved its plaque at phone width; a review found the page laggy
    and jumpy. Nothing here animates but the switches, nothing blurs, and every
    block has its size before its data arrives. Every colour is a token;
    translucent ones are mixed from tokens. The page is a container and reflows

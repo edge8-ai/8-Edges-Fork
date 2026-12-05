@@ -2,7 +2,7 @@
 // page"; ADR 0021), the dressedProfile page slot app/shell.ts hands the team
 // entity: the signed-in reader's own, and a teammate's. Each is the game
 // screen while the viewer's game style is on and the postcard view while it is
-// off (Khoa, 28 Oct 2026).
+// off (decided 28 Oct 2026).
 //
 // The fence holds in the signatures. OwnProfile takes no id: it reads the
 // reader from the request, behind ladders.mine, and draws their standing for

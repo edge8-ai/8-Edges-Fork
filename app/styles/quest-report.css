@@ -1,5 +1,5 @@
 /* The manager report (QS.3; ADR 0020), drawn by entities/quests/ui/QuestReport.tsx
-   at /admin/talent/quests, as Khoa approved its prototype on 2026-10-27: the
+   at /admin/talent/quests, as its prototype was approved 2026-10-27: the
    Bounty picker with the quest's facts beside it, the table in its box, and a
    footnote. The table and the pills are the admin ones; this sheet only lays
    out what they sit in. Every colour is a token. */
@@ -26,8 +26,8 @@
   .qr-empty { padding: 24px 16px; }
 }
 
-/* The same report on the Team view (QS.3b), at /team/quests/report, as Khoa
-   approved its prototype on 2026-10-28. It is drawn as the Quests page draws
+/* The same report on the Team view (QS.3b), at /team/quests/report, as its
+   prototype was approved 2026-10-28. It is drawn as the Quests page draws
    its cards: a 16px card, a face beside each name, and the page's own Standing
    pills (.qs-standing in quests.css, which this route loads first), so a Missed
    is a quiet dashed grey, not the Admin view's red. */
