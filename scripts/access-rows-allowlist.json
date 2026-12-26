@@ -1,0 +1,170 @@
+[
+  {
+    "role": "admin",
+    "permission": "assistant.query",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "admin",
+    "permission": "assistant.write",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "admin",
+    "permission": "crm.assume",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "admin",
+    "permission": "crm.collections",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "admin",
+    "permission": "crm.portal-invite",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "super-admin",
+    "permission": "finance.expenses",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "super-admin",
+    "permission": "people.identity",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "super-admin",
+    "permission": "people.pay",
+    "scope": "all",
+    "reason": "Declared in AE.1 (2026-10-08) and seeded in production that day by `npm run access:sync`, not by a migration; the row was live and unrevoked when this gate landed (2026-10-24). A fresh database replaying the migrations lacks it."
+  },
+  {
+    "role": "super-admin",
+    "permission": "coaching.everyone",
+    "scope": "all",
+    "reason": "Super Admin reaches every installed atom by rank (withSuperAdminEverything in kernel/identity/access.ts, 2026-10-29), so the Team signals page works with no row. Declared 2026-10-30 (Coaching Mirror, Build 1) without a migration so the change carries no SQL; a row can follow if Settings, Access should show it on the role."
+  },
+  {
+    "role": "practice",
+    "permission": "practice.enter",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.318) with the practice company, which has no page to enter it from yet. The row is written when that page ships, so nobody can be granted the role before then."
+  },
+  {
+    "role": "practice-trainer",
+    "permission": "practice.enter",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.318) with the practice company, which has no page to enter it from yet. The row is written when that page ships, so nobody can be granted the role before then."
+  },
+  {
+    "role": "practice-trainer",
+    "permission": "practice.reset",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.318) with the practice company, which has no page to enter it from yet. The row is written when that page ships, so nobody can be granted the role before then."
+  },
+  {
+    "role": "academy-admin",
+    "permission": "academy.learn",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.319) by the Academy, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "academy-admin",
+    "permission": "academy.manage",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.319) by the Academy, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "academy-admin",
+    "permission": "surface.team",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.319) by the Academy, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "team-member",
+    "permission": "academy.learn",
+    "scope": "own",
+    "reason": "Declared 2026-12-23 (I2.319) by the Academy, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "sales-manager",
+    "permission": "sales.rules",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "sales-manager",
+    "permission": "sales.work",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "sales-manager",
+    "permission": "surface.admin",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "salesperson",
+    "permission": "sales.work",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "salesperson",
+    "permission": "surface.admin",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "team-member",
+    "permission": "sales.refer",
+    "scope": "own",
+    "reason": "Declared 2026-12-23 (I2.320) by Sales, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-lead",
+    "permission": "property.lead",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-lead",
+    "permission": "property.settings",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-lead",
+    "permission": "property.work",
+    "scope": "own",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-lead",
+    "permission": "surface.admin",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-manager",
+    "permission": "property.work",
+    "scope": "own",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  },
+  {
+    "role": "property-manager",
+    "permission": "surface.admin",
+    "scope": "all",
+    "reason": "Declared 2026-12-23 (I2.321) by Property, which Edge8's own deployment does not install, so no migration here writes the row. The deployment that installs it writes it with `npm run access:sync`."
+  }
+]

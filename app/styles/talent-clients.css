@@ -1,0 +1,34 @@
+/* The Team page's Clients tab (T1.113): the folder row that opens to the people
+   placed with a client. It loads after talent-ats.css, which owns the table and
+   the person cell. Every colour is a token. */
+
+.ats-folder {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.ats-folder:focus-visible { outline: 2px solid var(--color-primary-blue); outline-offset: 2px; }
+.ats-folder svg { flex: none; width: 16px; height: 16px; }
+.ats-folder-name { font-size: 14px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--admin-ink); }
+.ats-folder-chev { transition: transform .15s; }
+.ats-folder-chev.is-open { transform: rotate(90deg); }
+
+/* Finger-sized where the pointer is one, as admin.css does for its own controls. */
+@media (pointer: coarse) {
+  .ats-folder { min-height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ats-folder-chev { transition: none; }
+}
