@@ -1,0 +1,43 @@
+{
+  "$comment": [
+    "Edge8 own deployment: every entity in the catalogue, internal ones included.",
+    "A deployment file is the list of entities a build installs. It must be closed under",
+    "`requires` (check:deployment), and `contacts` is implicit because every deployment has it."
+  ],
+  "name": "edge8",
+  "entities": [
+    "assistant",
+    "billing",
+    "boards",
+    "campaigns",
+    "client-programs",
+    "coaching",
+    "company-os",
+    "contacts",
+    "crm",
+    "finance",
+    "hiring",
+    "htt",
+    "ideas",
+    "ladders",
+    "library",
+    "mcp",
+    "notifications",
+    "onboarding",
+    "org",
+    "portal",
+    "quests",
+    "reimbursements",
+    "replenishment",
+    "retreats",
+    "team",
+    "time-off",
+    "training",
+    "work-requests"
+  ],
+  "notInstalled": {
+    "academy": "Brought back for client deployments (I2.319). Edge8's own training runs on the training entity; add academy to entities to turn it on.",
+    "sales": "Brought back for client deployments (I2.320). Edge8 sells from crm's own pipeline; add sales to entities to turn it on.",
+    "property": "Brought back for client deployments (I2.321). Edge8 manages no rentals; add property to entities to turn it on."
+  }
+}

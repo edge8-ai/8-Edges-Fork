@@ -1,0 +1,36 @@
+{
+  "members": [
+    {"Id": "mem-1", "CustomerId": "account-1", "FirstName": "Mika", "LastName": "Example", "Name": "Mika Example", "RegisteredEmail": "Mika@Example.com", "Role": "PropertyManager", "Teams": "|Blue Team|Managers|", "JobTitle": "Property Manager"},
+    {"Id": "mem-2", "CustomerId": "account-1", "FirstName": "Tove", "LastName": "Example", "RegisteredEmail": "tove@example.com", "Role": "PropertyManager", "Teams": "Green Team"}
+  ],
+  "contacts": [
+    {"Id": "con-owner-1", "CustomerId": "account-1", "Reference": "OWN001", "NameText": "Sample Owner One", "Email": "Owner.One@Example.com", "CellPhone": "0491 570 006", "IsOwner": true, "IsTenant": false, "IsSupplier": false, "IsArchived": false, "UpdatedOn": "2026-10-01T09:30:00", "Timestamp": 9007199254740993},
+    {"Id": "con-owner-2", "CustomerId": "account-1", "NameText": "Sample Owner No Email", "IsOwner": true, "IsTenant": false, "IsSupplier": false, "IsArchived": false, "Timestamp": 9007199254740995},
+    {"Id": "con-tenant-1", "CustomerId": "account-1", "NameText": "Sample Tenant One", "Email": "tenant.one@example.test", "Phone": "0491 570 156", "IsOwner": false, "IsTenant": true, "IsSupplier": false, "IsArchived": false, "Timestamp": 9007199254740995},
+    {"Id": "con-supplier-1", "CustomerId": "account-1", "NameText": "Sample Plumbing", "IsOwner": false, "IsTenant": false, "IsSupplier": true, "IsArchived": true, "ArchivedOn": "2026-03-02T00:00:00", "Timestamp": 9007199254740997},
+    {"CustomerId": "account-1", "NameText": "A record without an Id", "Timestamp": 9007199254740999}
+  ],
+  "lots": [
+    {"Id": "lot-1", "CustomerId": "account-1", "Reference": "L001", "AddressText": "1 Example Street, Exampleville", "ActiveManagerMemberId": "mem-1", "OwnerContactId": "con-owner-1", "TenantContactId": "con-tenant-1", "IsRental": true, "Vacant": false, "NextInspectionOn": "2026-10-20T00:00:00", "IsArchived": false, "UpdatedOn": "2026-10-02T08:00:00", "Timestamp": 9007199254741001},
+    {"Id": "lot-2", "CustomerId": "account-1", "AddressText": "2 Example Street, Exampleville", "ActiveManagerMemberId": "mem-2", "OwnerContactId": "con-owner-2", "IsRental": true, "Vacant": true, "IsArchived": false, "Timestamp": 9007199254741003}
+  ],
+  "lots_archived": [
+    {"Id": "lot-9", "CustomerId": "account-1", "AddressText": "9 Example Street, Exampleville", "IsRental": true, "IsArchived": true, "ArchivedOn": "2025-12-01T00:00:00"}
+  ],
+  "tenancies": [
+    {"Id": "ten-1", "CustomerId": "account-1", "LotId": "lot-1", "ContactId": "con-tenant-1", "TenancyStart": "2025-07-01T00:00:00", "AgreementStart": "2025-07-01T00:00:00", "AgreementEnd": "2026-06-30T00:00:00", "NextReviewDate": "2026-12-01T00:00:00", "IsActive": true, "IsClosed": false, "RentAmount": 610.5, "RentPeriod": "Weekly", "PaidTo": "2026-10-02T00:00:00", "EffectivePaidTo": "2026-10-09T00:00:00", "UpdatedOn": "2026-10-05T10:00:00"},
+    {"Id": "ten-old", "CustomerId": "account-1", "LotId": "lot-2", "ContactId": "con-tenant-1", "TenancyEnd": "2026-01-31T00:00:00", "IsActive": false, "IsClosed": true, "RentAmount": 600, "RentPeriod": "Weekly"}
+  ],
+  "balances": [
+    {"Id": "ten-1", "CustomerId": "account-1", "LotId": "lot-1", "ContactId": "con-tenant-1", "ArrearsDays": 4, "TotalArrears": 240.254, "IsActive": true}
+  ],
+  "inspections": [
+    {"Id": "ins-1", "CustomerId": "account-1", "LotId": "lot-1", "ManagerMemberId": "mem-1", "Type": "Routine", "Status": "Scheduled", "StartTime": "2026-10-20T10:00:00", "DueDate": "2026-10-20T00:00:00", "UpdatedOn": "2026-10-03T09:00:00", "Timestamp": 9007199254741005}
+  ],
+  "jobtasks": [
+    {"Id": "job-1", "CustomerId": "account-1", "LotId": "lot-1", "Number": 2001, "CreatedOn": "2026-09-01T09:00:00", "Status": "Assigned", "Priority": "High", "DueDate": "2026-09-15T00:00:00", "ManagerMemberId": "mem-1", "Summary": "Leaking tap", "Timestamp": 9007199254741007}
+  ],
+  "tasks": [
+    {"Id": "task-1", "CustomerId": "account-1", "LotId": "lot-1", "TaskStatus": "ToDo", "Priority": 2, "DueDate": "2026-10-01T00:00:00", "ManagerMemberId": "mem-1", "Summary": "Ask about the lease", "TaskChecklists": [{"Rank": 1, "Name": "Ring the owner", "IsCompleted": true, "CompletedOn": "2026-09-20T15:00:00"}, {"Rank": 2, "Name": "Send the offer", "IsCompleted": false}], "Timestamp": 9007199254741009}
+  ]
+}

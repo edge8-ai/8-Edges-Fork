@@ -1,0 +1,788 @@
+/* Brand typeface: Manrope (SIL Open Font License 1.1), self-hosted.
+   Replaces SVN-Gilroy, which was a licensed font whose bold cut was never
+   licensed or committed. That left every font-weight above 500 silently
+   rendering as Medium, because a missing face falls back to the nearest weight
+   in the same family rather than failing.
+
+   Manrope is a variable font: one file per subset spans weights 200-800, so the
+   full weight ramp is real, including the 550/650/750 steps used in the OS.
+   Chosen partly on metrics: average advance width is within 1.6% of SVN-Gilroy,
+   so existing layouts reflow as little as possible.
+
+   Subsets mirror Google's own split. vietnamese is required for team and client
+   names in the OS (people.full_name), not just for static page copy. */
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-latin.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-latin-ext.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/manrope-vietnamese.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* Design tokens (brand palette, public-site aliases, --admin-* app tokens)
+   are defined once in app/styles/tokens.css, imported by app/layout.tsx. */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+a { color: var(--link); text-decoration: none; transition: color 0.2s ease; }
+a:hover { color: var(--link-hover); }/* Dark-background sections swap link tokens to the higher-contrast variant. */
+.hero, .shift-payoff, .mental, .engage-transparency, .sidebar-cta, .stat-pullquote, .approach-callout, .track-record, .rt-price-box, .rt-total, .dropdown, footer {
+  --link: var(--link-on-dark);
+  --link-hover: var(--link-on-dark-hover);
+}
+
+h1, h2, h3, h4, h5, h6 { font-weight: 400; }
+.nav-logo img { width: auto; }
+.footer-logo img { width: auto; }
+
+body {
+  background: var(--white);
+  color: var(--dark);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── UTILITY ─────────────────────────────────────── */
+/* The page covers the whole screen (viewport-fit=cover, M8.2): a section's
+   colour runs edge to edge, and in landscape its text keeps clear of a
+   notch. The sides are 24px wherever there is no inset, which is every other
+   screen. */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 max(24px, env(safe-area-inset-right, 0px)) 0 max(24px, env(safe-area-inset-left, 0px));
+}
+.section { padding: 96px 0; }
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--body-text);
+  background: var(--tint);
+  border-radius: 40px;
+  padding: 4px 12px;
+  margin-bottom: 16px;
+}
+.section-title {
+  font-family: var(--font-display);
+  /* Scales down on a phone: a fixed 48px cut "Transformation." off at 375px
+     and ran some headings to six or seven lines (M6.3). 48px from 600px up. */
+  font-size: clamp(30px, 8vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dark);
+}
+/* Workflow, plan and private pages stack several sections per page, where the
+   48px marketing heading is too heavy. This existed as 106 identical inline
+   `fontSize: 34` overrides; 32px is the nearest step on the type scale. */
+.section-title--sm { font-size: 32px; }
+.section-sub {
+  font-size: 16px;
+  color: var(--body-text);
+  line-height: 1.7;
+  max-width: 620px;
+}
+
+/* ─── BUTTONS ────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  border-radius: var(--radius-btn);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--dark);
+  color: var(--white);
+  box-shadow: none;
+}
+.btn-primary:hover {
+  color: var(--white);
+  background: var(--blue);
+  box-shadow: none;
+}
+.btn-secondary {
+  background: var(--blue);
+  color: var(--white);
+  box-shadow: none;
+}
+.btn-secondary:hover {
+  color: var(--white);
+  background: var(--dark);
+  box-shadow: none;
+}
+.btn-ghost-light {
+  background: transparent;
+  color: var(--dark);
+  border: 1.5px solid var(--tint-deep);
+}
+.btn-ghost-light:hover { border-color: var(--blue); color: var(--blue); }
+
+/* ─── NAV ──────────────────────────────────────────── */
+/* The fixed nav is near-opaque at rest and fully opaque once the page has scrolled (Nav.tsx toggles .is-scrolled). */
+#navbar.is-scrolled { background: color-mix(in srgb, var(--color-bg-primary) 99%, transparent); }
+
+/* The site's header only (Nav.tsx). This was a bare `nav` until M2.12, which
+   reached every <nav> in the admin, team and portal shells as well: tabs, chip
+   rows and the sidebars each had to opt out, and one that did not (the program
+   page's repo chips) was pinned in a blurred strip over the top of the screen. */
+#navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: color-mix(in srgb, var(--white) 97%, transparent);
+  backdrop-filter: blur(16px);
+  transition: var(--transition);
+}
+/* The page covers the whole screen since the root layout sets viewport-fit
+   to cover (M8.2), so the site's bar keeps its logo and links below the
+   status bar when a phone gives the page that strip (its .container keeps
+   them clear of a notch in landscape). The inset is zero on a screen without
+   one. By id, because the bare nav rule above also reaches the admin's navs. */
+#navbar { padding-top: env(safe-area-inset-top, 0px); }
+#mobileMenu {
+  top: calc(68px + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px));
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+.nav-logo img { height: 36px; display: block; }
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+.nav-links > li { position: relative; }
+.nav-links > li > a,
+.nav-links > li > button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--body-text);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  font-family: var(--font-body);
+}
+.nav-links > li > a:hover,
+.nav-links > li > button:hover { color: var(--blue); background: transparent; }
+.dropdown-icon { font-size: 11px; transition: var(--transition); }
+.nav-links > li:hover .dropdown-icon { transform: rotate(180deg); }
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  background: var(--dark-card);
+  border: 1px solid color-mix(in srgb, var(--tint) 10%, transparent);
+  border-radius: var(--radius);
+  min-width: 220px;
+  padding: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition);
+  box-shadow: 0 20px 60px color-mix(in srgb, var(--dark) 50%, transparent);
+}
+.dropdown::before {
+  content: '';
+  position: absolute;
+  top: -16px;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+.nav-links > li:hover .dropdown,
+.nav-links > li.open .dropdown {
+  opacity: 1;
+  pointer-events: all;
+  transform: translateX(-50%) translateY(0);
+}
+.dropdown a {
+  display: block;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: var(--grey-light);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+.dropdown a:hover { color: var(--white); background: color-mix(in srgb, var(--blue) 14%, transparent); }
+.nav-cta { margin-left: 16px; }
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+.nav-hamburger span {
+  display: block;
+  width: 22px; height: 2px;
+  background: var(--dark);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+/* On touch the 34x26 menu button gains a 44px hit area and looks the same
+   (mobile plan M7.4). */
+@media (pointer: coarse) {
+  .nav-hamburger { position: relative; }
+  .nav-hamburger::after { content: ''; position: absolute; inset: calc(50% - 22px); }
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 68px; left: 0; right: 0; bottom: 0;
+  background: var(--white);
+  overflow-y: auto;
+  padding: 16px 24px 32px;
+  z-index: 999;
+  overscroll-behavior: contain;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 8px 32px color-mix(in srgb, var(--dark) 12%, transparent);
+}
+.mobile-menu.open { display: flex; }
+/* The hamburger only exists at 960px and below (M6.4). Turned to landscape with the
+   menu open, a phone is wider than that, and the menu stayed up with nothing
+   to close it (M2.4). */
+@media (min-width: 961px) { .mobile-menu.open { display: none; } }
+.mobile-menu > a {
+  display: block;
+  padding: 12px 16px;
+  color: var(--dark);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+.mobile-menu > a:hover { background: var(--tint); }
+.mobile-accordion { display: flex; flex-direction: column; }
+.mobile-accordion-toggle {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px;
+  background: none; border: none; cursor: pointer;
+  font-family: var(--font-body); font-size: 15px; font-weight: 600;
+  color: var(--dark); border-radius: var(--radius-sm);
+  width: 100%; text-align: left; transition: var(--transition);
+}
+.mobile-accordion-toggle:hover { background: var(--tint); }
+.mobile-accordion-icon {
+  font-size: 12px; color: var(--grey-mid);
+  transition: transform 0.22s ease; flex-shrink: 0;
+}
+.mobile-accordion.open .mobile-accordion-icon { transform: rotate(180deg); }
+.mobile-accordion-panel {
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 0 8px 16px;
+}
+.mobile-accordion.open .mobile-accordion-panel { display: flex; }
+.mobile-accordion-panel a {
+  display: block;
+  padding: 10px 16px;
+  color: var(--grey-mid);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+.mobile-accordion-panel a:hover { background: var(--tint); color: var(--dark); }
+.mobile-menu .btn { width: 100%; justify-content: center; margin-top: 12px; color: var(--white) !important; }
+
+/* ─── HERO ────────────────────────────────────────── */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: var(--white);
+  padding-bottom: 24px;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 65% 35%, color-mix(in srgb, var(--blue) 9%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at 10% 80%, color-mix(in srgb, var(--mint) 8%, transparent) 0%, transparent 60%);
+}
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--dark) 3%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--dark) 3%, transparent) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+  padding-top: 80px;
+  padding-bottom: 16px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--body-text);
+  margin-bottom: 24px;
+  padding: 6px 16px;
+  background: var(--tint);
+  border-radius: 40px;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.7); }
+}
+.hero-headline {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 7vw, 88px);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--dark);
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.hero-headline .x { color: var(--blue); }
+.hero-headline .num { color: var(--dark); }
+.hero-headline .accent { color: var(--blue); }
+.hero-sub {
+  font-size: clamp(17px, 2.2vw, 22px);
+  color: var(--body-text);
+  line-height: 1.55;
+  max-width: 680px;
+  margin: 24px 0 8px;
+  text-align: center;
+}
+.hero-sub .accent { color: var(--blue); font-weight: 500; }
+.section-title .accent { color: var(--blue); }
+.hero-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.hero-actions .btn { padding: 16px 32px; font-size: 15px; }
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(6px); }
+}
+
+/* ─── THE SHIFT (AI AGENTS JOIN THE TEAM) ─────────── */
+.shift { background: var(--white); }
+
+/* ─── MENTAL MODELS ──────────────────────────────── */
+.mental {
+  background: var(--dark);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+.mental::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 40% at 15% 20%, color-mix(in srgb, var(--blue) 18%, transparent) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 85% 80%, color-mix(in srgb, var(--mint) 10%, transparent) 0%, transparent 60%);
+  pointer-events: none;
+}
+.mental > * { position: relative; z-index: 1; }
+
+/* ─── WHY CLAUDE ─────────────────────────────────── */
+.claude { background: var(--tint); }
+
+/* ─── PHOTO GALLERY ─────────────────────────────────── */
+@keyframes gallery-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ─── TESTIMONIALS ────────────────────────────────── */
+.testimonials { background: var(--white); overflow: hidden; }
+
+/* ─── TECH-FORWARD DEF ────────────────────────────── */
+.definition { background: var(--white); position: relative; overflow: hidden; }
+.definition::before {
+  content: '"';
+  position: absolute;
+  top: -40px; left: -20px;
+  font-size: 400px; /* scale-ok: decorative quotation glyph, not type */
+  font-family: Georgia, serif;
+  color: color-mix(in srgb, var(--dark) 4%, transparent);
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* ─── 8 STEPS ─────────────────────────────────────── */
+.steps { background: var(--white); }
+
+/* ─── IMPACT METRICS ──────────────────────────────── */
+.metrics { background: var(--white); }
+
+/* ─── CORE SOLUTIONS ──────────────────────────────── */
+.solutions { background: var(--white); }
+
+/* ─── FORMS ───────────────────────────────────────── */
+form { display: flex; flex-direction: column; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+label { font-size: 13px; font-weight: 600; color: var(--dark); }
+/* Checkboxes and radios keep their native look. The field reset below used
+   to reach them too: appearance: none removed the tick and width: 100%
+   stretched the box across the line, as on the 8-edges demo (M6.6). :where()
+   keeps this selector as weak as a bare `input`, so every class rule that
+   styles a field still wins over it. */
+input:where(:not([type="checkbox"], [type="radio"])), select, textarea {
+  background: var(--white);
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  color: var(--dark);
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 12px 16px;
+  transition: var(--transition);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7280' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-color: var(--tint);
+  padding-right: 40px;
+  cursor: pointer;
+}
+select option { background: var(--white); color: var(--dark); }
+input:focus, select:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-glow); background: var(--white); }
+input::placeholder, textarea::placeholder { color: var(--grey-mid); }
+textarea { resize: vertical; min-height: 120px; }
+.form-submit { margin-top: 8px; }
+.form-submit .btn { width: 100%; justify-content: center; padding: 16px; font-size: 15px; }
+
+/* Form card */
+.form-card { background: var(--white); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 40px; }
+
+/* ─── TEXT LINK ───────────────────────────────────── */
+.text-link {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+.text-link:hover { color: var(--dark); }
+
+/* ─── PARTNERS ────────────────────────────────────── */
+.partners { background: var(--white); padding: 56px 0; }
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ─── FOOTER ──────────────────────────────────────── */
+footer {
+  background: var(--dark);
+  border-top: 1px solid color-mix(in srgb, var(--tint) 8%, transparent);
+  padding: 64px 0 32px;
+}
+.footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+.footer-logo { margin-bottom: 18px; }
+.footer-logo img { height: 32px; }
+.footer-desc { font-size: 14px; color: var(--grey-mid); line-height: 1.5; max-width: 260px; margin-bottom: 20px; }
+.footer-social a {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 14px; font-weight: 600; color: var(--grey-mid);
+  text-decoration: none; transition: color 0.2s ease;
+}
+.footer-social a:hover { color: var(--mint); }
+.footer-col-title { font-size: 16px; font-weight: 600; color: var(--white); margin-bottom: 18px; }
+.footer-col-title--gap { margin-top: 28px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { font-size: 14px; color: var(--grey-mid); text-decoration: none; transition: color 0.2s ease; }
+.footer-links a:hover { color: var(--tint); }
+/* On touch each 22px footer link's hit area grows by half the 10px gap above
+   and below it, so the list splits evenly between its links and looks the
+   same (M7.4). That makes 32px: the full 44 would need the links further
+   apart, which is a change to the footer's look. Each link already spans
+   its column's width. */
+@media (pointer: coarse) {
+  .footer-links a { position: relative; }
+  .footer-links a::after { content: ''; position: absolute; inset: -5px 0; }
+}
+.footer-contact { display: flex; flex-direction: column; gap: 12px; }
+.footer-contact-item { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--grey-mid); }
+.footer-contact-icon {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--grey-mid);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.footer-contact-icon svg { width: 14px; height: 14px; fill: none; stroke: var(--dark); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.footer-contact-item a { color: inherit; text-decoration: none; transition: var(--transition); }
+.footer-contact-item a:hover { color: var(--mint); }
+.footer-bottom {
+  border-top: 1px solid color-mix(in srgb, var(--tint) 8%, transparent);
+  padding-top: 24px; display: flex; justify-content: space-between;
+  align-items: center; flex-wrap: wrap; gap: 12px;
+}
+.footer-copy { font-size: 14px; color: var(--grey-mid); }
+.footer-bottom-links { display: flex; gap: 20px; }
+.footer-bottom-links a { font-size: 14px; color: var(--grey-mid); text-decoration: none; transition: color 0.2s ease; }
+.footer-bottom-links a:hover { color: var(--tint); }
+
+/* ─── SCROLL ANIMATIONS ───────────────────────────── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ─── RESPONSIVE ──────────────────────────────────── */
+@media (max-width: 1024px) {
+.footer-top { grid-template-columns: 1fr 1fr; }
+}
+
+/* The hamburger takes over at 960px, not 768: between the two the full nav
+   did not fit, and "Book a Conversation" ran off the edge of a phone held in
+   landscape at 812-852px (M6.4). The menu it opens has no breakpoint of its
+   own, so it works wherever the hamburger shows. */
+@media (max-width: 960px) {
+.nav-links, .nav-cta { display: none; }
+.nav-hamburger { display: flex; }
+}
+
+@media (max-width: 768px) {
+.section { padding: 64px 0; }
+.footer-top { grid-template-columns: 1fr; }
+.footer-bottom { flex-direction: column; align-items: flex-start; }
+.form-row { grid-template-columns: 1fr; }
+input:where(:not([type="checkbox"], [type="radio"])), select, textarea { width: 100%; font-size: 16px; }
+.hero-actions { flex-direction: column; align-items: center; }
+}
+@media (max-width: 480px) {
+.hero-headline { font-size: 40px; }
+}
+
+/* ═══ CAREERS PAGE ═════════════════════════════════════════════════════ */
+.job-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+.job-title a { color: inherit; text-decoration: none; }
+.job-title a:hover { color: var(--blue); }
+
+/* ─── Reserve form (/reserve/saigon-private) ─── */
+/* The retreat pages moved to the marketing site (R2.59.2) and took their
+   styles with them. The reserve page stays on the App, so its form
+   (PrivateSessionReserve) keeps these. */
+.rt-reserve { padding: 32px; }
+.rt-reserve-form { display: flex; flex-direction: column; gap: 28px; }
+.rt-fieldset { border: 0; padding: 0; margin: 0; }
+.rt-reserve-label { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey-mid); margin-bottom: 10px; padding: 0; }
+.rt-day-toggle { display: flex; gap: 10px; }
+.rt-day-btn {
+  flex: 1; padding: 14px 0; border-radius: 12px;
+  border: 1.5px solid var(--card-border); background: var(--white);
+  cursor: pointer; transition: var(--transition);
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+}
+.rt-day-btn:hover { border-color: var(--blue); }
+.rt-day-btn.is-active { border-color: var(--blue); background: var(--blue-glow); }
+.rt-day-btn-num { font-family: var(--font-display); font-size: 24px; font-weight: 600; color: var(--dark); }
+.rt-day-btn-unit { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--grey-mid); }
+.rt-reserve-hint { margin-top: 8px; font-size: 12px; color: var(--grey-mid); line-height: 1.5; }
+.rt-stepper {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px 18px; border: 1px solid var(--card-border); border-radius: 12px; background: var(--white);
+}
+.rt-stepper-controls { display: flex; align-items: center; gap: 14px; }
+.rt-stepper-btn {
+  width: 38px; height: 38px; border-radius: 10px;
+  border: 1px solid var(--card-border); background: var(--tint);
+  font-size: 20px; color: var(--dark); cursor: pointer; transition: var(--transition);
+  display: flex; align-items: center; justify-content: center;
+}
+.rt-stepper-btn:hover:not(:disabled) { border-color: var(--blue); color: var(--blue); }
+.rt-stepper-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.rt-stepper-value { font-family: var(--font-display); font-size: 26px; font-weight: 600; color: var(--dark); min-width: 36px; text-align: center; }
+.rt-stepper-note { font-size: 13px; color: var(--grey-mid); text-align: right; }
+.rt-total {
+  background: var(--dark); color: var(--white); border-radius: 14px; padding: 20px 24px;
+  display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px;
+}
+.rt-total-label { font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: color-mix(in srgb, var(--white) 60%, transparent); }
+.rt-total-num { font-family: var(--font-display); font-size: 32px; font-weight: 600; color: var(--white); margin-top: 2px; line-height: 1; }
+.rt-total-meta { text-align: right; font-size: 13px; color: color-mix(in srgb, var(--white) 70%, transparent); line-height: 1.6; }
+.rt-fields { display: flex; flex-direction: column; gap: 18px; }
+.rt-form-error { font-size: 13px; color: var(--color-err-strong); font-weight: 500; }
+.rt-reserve-fine { margin-top: 10px; font-size: 12px; color: var(--grey-mid); text-align: center; line-height: 1.5; }
+
+/* ─── Responsive ─── */
+@media (max-width: 760px) {
+.rt-reserve { padding: 24px; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LIGHT ARTICLE PAGES (xp-*) — the retreats' PageHeader and Block, which
+   the unsubscribe page draws with. They began as the Vietnam Experience
+   pages, which moved to the marketing site (R2.59.2).
+   ═══════════════════════════════════════════════════════════ */
+.xp-page { background: var(--white); color: var(--dark); }
+.xp-page a { text-decoration: none; }
+.xp-page .eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue);
+  margin-bottom: 14px;
+}
+
+/* ─── Article ─── */
+.xp-article { max-width: 800px; margin: 0 auto; padding: 120px 24px 96px; }
+.xp-backlink { display: inline-flex; font-size: 13px; font-weight: 600; color: var(--blue); margin-bottom: 32px; }
+.xp-backlink:hover { color: var(--dark); }
+.xp-article-head h1 {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(34px, 5.5vw, 58px); line-height: 1.08;
+  letter-spacing: -0.02em; color: var(--dark); margin-top: 4px;
+}
+.xp-lead, .xp-article-head .xp-lead {
+  font-size: clamp(17px, 2vw, 20px); line-height: 1.6; color: var(--grey-mid);
+  margin-top: 20px; max-width: 60ch;
+}
+.xp-blocks { display: flex; flex-direction: column; gap: 56px; margin-top: 56px; }
+.xp-block h2 {
+  font-family: var(--font-display); font-weight: 600;
+  font-size: clamp(24px, 3vw, 32px); line-height: 1.15; color: var(--dark);
+  margin-bottom: 20px;
+}
+.xp-body { display: flex; flex-direction: column; gap: 18px; }
+.xp-body p { font-size: 16px; line-height: 1.75; color: var(--body-text); }
+.xp-body a { color: var(--blue); text-decoration: none; }
+.xp-body a:hover { color: var(--link-hover); }
+.xp-body ul { display: flex; flex-direction: column; gap: 8px; padding-left: 20px; }
+.xp-body li { font-size: 16px; line-height: 1.75; color: var(--body-text); }
+
+/* ─── BRAND NAME ──────────────────────────────────── */
+/* The brand name is never written in all caps (see CLAUDE.md). Many label styles on
+   both the site and the OS apply text-transform: uppercase, which silently
+   renders the brand as "EDGE8". Those label classes are shared with non-brand
+   labels, so they cannot simply drop the transform.
+
+   Add .brand-label to any label whose text contains the brand name. It opts
+   that one label out of the uppercase transform, and out of the tracking that
+   accompanies it, without touching its siblings.
+
+   The selector is doubled so it wins over any single-class label rule
+   regardless of stylesheet order: globals.css, admin.css, CSS modules and
+   styled-jsx all declare these labels at single-class specificity.
+
+   Limit: a label rule written with two or more classes (for example
+   `.some-doc .ck-tag`) ties or beats this, so it needs a local fix instead.
+   One page in the codebase hits that case and fixes it locally. */
+.brand-label.brand-label {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* ─── Shared site sections (the reserve page's recap and steps, which the
+   checkout success page reuses, and the site logo) ──
+   Used on several pages, so they live in the global sheet under the site-* namespace. */
+
+.blog { background: var(--white); }
+
+.contact { background: var(--white); }
+
+.site-reserve-inline-link { color: var(--blue); text-decoration: none; }
+
+.site-reserve-inline-link:hover { color: var(--link-hover); }
+
+.site-reserve-recap-label {
+  display: inline-block; font-size: 12px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue); margin-bottom: 16px;
+}
+
+.reserve-incl, .site-reserve-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+
+.reserve-incl li, .site-reserve-steps li { display: flex; gap: 12px; align-items: flex-start; }
+
+.site-reserve-incl-head { display: block; font-size: 15px; font-weight: 600; color: var(--dark); }
+
+.site-reserve-incl-sub { display: block; font-size: 13px; color: var(--grey-mid); margin-top: 2px; line-height: 1.5; }
+
+.site-reserve-step-num {
+  flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px;
+  border: 1px solid var(--card-border); background: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600; color: var(--dark);
+}
+
+.case-studies { background: var(--white); }
+
+.site-logo-32 { width: auto; height: 32px; }
+.site-logo-36 { width: auto; height: 36px; }
+
+/* The text wordmark the header and footer render when no logo is configured.
+   A fork excludes the upstream's logo files (trademark), so this is what stands
+   in until it points NEXT_PUBLIC_LOGO_URL at its own. */
+.site-wordmark {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}

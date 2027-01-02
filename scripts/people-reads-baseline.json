@@ -1,0 +1,388 @@
+{
+  "entities/billing/api/stripe/webhook/fulfilment.ts": {
+    "people": 1
+  },
+  "entities/boards/lib/deliverable-shape.ts": {
+    "people": 1
+  },
+  "entities/boards/lib/idea-cards.ts": {
+    "people": 1
+  },
+  "entities/boards/lib/meeting-cards.ts": {
+    "people": 2
+  },
+  "entities/campaigns/lib/broadcast-report.ts": {
+    "people": 1
+  },
+  "entities/campaigns/lib/broadcasts.ts": {
+    "people": 1
+  },
+  "entities/campaigns/lib/marketing.ts": {
+    "people": 1
+  },
+  "entities/campaigns/lib/personal/data.ts": {
+    "people": 1
+  },
+  "entities/campaigns/lib/personal/send.ts": {
+    "people": 1
+  },
+  "entities/coaching/lib/ai-context.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/coaching-lookups.ts": {
+    "team_members": 1
+  },
+  "entities/coaching/lib/cycle-shared.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/goals.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/noticed.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/recap-publish.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/rows.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/session-done.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/data/shared-key-result.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/quarterly-review.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/coaching/lib/transcript.ts": {
+    "team_members": 1
+  },
+  "entities/company-os/lib/access-screen.ts": {
+    "people": 2
+  },
+  "entities/company-os/lib/portal-assume.ts": {
+    "people": 2
+  },
+  "entities/company-os/lib/team-assumable.ts": {
+    "people": 1
+  },
+  "entities/company-os/routes/admin/(dashboard)/revenue/aio-pad/page.tsx": {
+    "people": 1
+  },
+  "entities/company-os/routes/admin/(dashboard)/revenue/orders/page.tsx": {
+    "people": 1
+  },
+  "entities/contacts/lib/affiliates.ts": {
+    "people": 2
+  },
+  "entities/contacts/lib/person-companies.ts": {
+    "people": 2
+  },
+  "entities/contacts/lib/staff-assignments.ts": {
+    "people": 6,
+    "team_members": 4
+  },
+  "entities/crm/lib/account-health.ts": {
+    "people": 1
+  },
+  "entities/crm/lib/agreements.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/coaches.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/inquiry-chain-store.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/inquiry-triage-view.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/installs.ts": {
+    "people": 1
+  },
+  "entities/crm/lib/portal.ts": {
+    "people": 1
+  },
+  "entities/crm/lib/proposal-accept.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/revenue-metrics/deals.ts": {
+    "people": 1
+  },
+  "entities/crm/lib/revenue-metrics/lead-queue.ts": {
+    "people": 2
+  },
+  "entities/crm/lib/revenue-metrics/overview.ts": {
+    "people": 1
+  },
+  "entities/crm/routes/admin/(dashboard)/revenue/deals/[id]/page.tsx": {
+    "people": 4
+  },
+  "entities/crm/routes/admin/(dashboard)/revenue/deals/page.tsx": {
+    "people": 2
+  },
+  "entities/crm/routes/admin/(dashboard)/revenue/inquiries/page.tsx": {
+    "people": 1
+  },
+  "entities/crm/routes/admin/(dashboard)/revenue/leads/page.tsx": {
+    "people": 1
+  },
+  "entities/finance/lib/contractor-payments.ts": {
+    "people": 1
+  },
+  "entities/finance/routes/admin/(dashboard)/revenue/invoices/invoice-shared.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/application-lookups.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/ats/loop.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/chain/store-rows.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/chain/view.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/interview-panelist.ts": {
+    "people": 1
+  },
+  "entities/hiring/lib/interview-seats.ts": {
+    "people": 4
+  },
+  "entities/hiring/lib/requisitions.ts": {
+    "people": 1
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/applications/[id]/page.tsx": {
+    "people": 3
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/applications/actions.ts": {
+    "people": 1
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/applications/interview-actions.ts": {
+    "people": 1
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/candidate-pool/page.tsx": {
+    "people": 1
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/jobs/[id]/page.tsx": {
+    "people": 1
+  },
+  "entities/hiring/routes/admin/(dashboard)/talent/jobs/page.tsx": {
+    "people": 2
+  },
+  "entities/ideas/crons/ideas-digest.ts": {
+    "people": 1
+  },
+  "entities/ideas/lib/ai/idea-plan.ts": {
+    "people": 1
+  },
+  "entities/ideas/lib/idea-lookups.ts": {
+    "people": 1
+  },
+  "entities/ideas/lib/innovation-weekly.ts": {
+    "people": 1
+  },
+  "entities/ideas/lib/spark-store.ts": {
+    "people": 2
+  },
+  "entities/ideas/routes/admin/(dashboard)/innovation/ideas/idea-shared.ts": {
+    "people": 1
+  },
+  "entities/notifications/lib/inbox.ts": {
+    "people": 1
+  },
+  "entities/onboarding/lib/cycle.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/onboarding/routes/admin/(dashboard)/talent/onboarding/actions.ts": {
+    "team_members": 1
+  },
+  "entities/onboarding/routes/admin/(dashboard)/talent/onboarding/plan/[id]/page.tsx": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/onboarding/routes/team/(dashboard)/onboarding/plan/[id]/page.tsx": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/org/lib/equipment-purchases.ts": {
+    "people": 2
+  },
+  "entities/org/lib/equipment-shared.ts": {
+    "people": 2
+  },
+  "entities/org/lib/equipment.ts": {
+    "people": 1
+  },
+  "entities/org/lib/fleet-fitness.ts": {
+    "people": 1
+  },
+  "entities/org/lib/kudos.ts": {
+    "people": 2
+  },
+  "entities/org/lib/survey-assignments.ts": {
+    "people": 2
+  },
+  "entities/org/lib/survey-export.ts": {
+    "people": 1
+  },
+  "entities/org/routes/admin/(dashboard)/operations/surveys/[id]/page.tsx": {
+    "people": 1
+  },
+  "entities/org/routes/admin/(dashboard)/operations/surveys/[id]/results/page.tsx": {
+    "people": 1
+  },
+  "entities/portal/lib/team.ts": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/portal/lib/time-off.ts": {
+    "people": 1
+  },
+  "entities/portal/lib/users.ts": {
+    "people": 1
+  },
+  "entities/reimbursements/lib/advance-export.ts": {
+    "people": 1
+  },
+  "entities/reimbursements/lib/advance-history.ts": {
+    "people": 1
+  },
+  "entities/reimbursements/lib/advance-queue.ts": {
+    "people": 1
+  },
+  "entities/reimbursements/lib/my-claims.ts": {
+    "people": 3
+  },
+  "entities/reimbursements/lib/run-view.ts": {
+    "people": 1
+  },
+  "entities/retreats/lib/event-agenda.ts": {
+    "people": 1
+  },
+  "entities/retreats/lib/event-commands.ts": {
+    "people": 1
+  },
+  "entities/retreats/lib/gallery.ts": {
+    "people": 1
+  },
+  "entities/retreats/routes/admin/(dashboard)/revenue/events/[id]/page.tsx": {
+    "people": 1
+  },
+  "entities/retreats/routes/admin/(dashboard)/revenue/events/[id]/roster.csv/route.ts": {
+    "people": 1
+  },
+  "entities/retreats/routes/admin/(dashboard)/revenue/events/page.tsx": {
+    "people": 1
+  },
+  "entities/retreats/routes/events/[slug]/actions.ts": {
+    "people": 1
+  },
+  "entities/time-off/lib/leave-lookups.ts": {
+    "people": 2,
+    "team_members": 2
+  },
+  "entities/time-off/lib/morning-lines.ts": {
+    "team_members": 2
+  },
+  "entities/time-off/lib/out-today.ts": {
+    "people": 2,
+    "team_members": 2
+  },
+  "entities/time-off/routes/admin/(dashboard)/operations/time-off/requests/page.tsx": {
+    "people": 1,
+    "team_members": 1
+  },
+  "entities/training/crons/training-weekly-recap.ts": {
+    "people": 1
+  },
+  "entities/training/lib/assignments.ts": {
+    "people": 1
+  },
+  "entities/training/lib/attendance-word.ts": {
+    "people": 1
+  },
+  "entities/training/lib/change-notes.ts": {
+    "people": 1
+  },
+  "entities/training/lib/class-read.ts": {
+    "people": 2
+  },
+  "entities/training/lib/client-read.ts": {
+    "people": 1
+  },
+  "entities/training/lib/english-evaluation.ts": {
+    "people": 1
+  },
+  "entities/training/lib/homework-standing.ts": {
+    "people": 1
+  },
+  "entities/training/lib/learner-notes.ts": {
+    "people": 1
+  },
+  "entities/training/lib/lesson-feedback.ts": {
+    "people": 2
+  },
+  "entities/training/lib/my-session.ts": {
+    "people": 2
+  },
+  "entities/training/lib/outcomes.ts": {
+    "people": 1
+  },
+  "entities/training/lib/plan-read.ts": {
+    "people": 4
+  },
+  "entities/training/lib/prep-draft.ts": {
+    "people": 1
+  },
+  "entities/training/lib/session-plan.ts": {
+    "people": 1
+  },
+  "entities/training/lib/trainings.ts": {
+    "people": 2
+  },
+  "entities/training/lib/weekly-recap.ts": {
+    "people": 2
+  },
+  "entities/work-requests/lib/client-work-requests.ts": {
+    "people": 1
+  },
+  "entities/work-requests/lib/contractor-payments.ts": {
+    "people": 1
+  },
+  "entities/work-requests/lib/contractor-work-submit.ts": {
+    "people": 2
+  },
+  "entities/work-requests/lib/work-requests.ts": {
+    "people": 1
+  },
+  "entities/work-requests/routes/admin/(dashboard)/operations/contractor-payments/payment-shared.ts": {
+    "people": 1
+  },
+  "entities/work-requests/routes/admin/(dashboard)/operations/contractor-requests/request-shared.ts": {
+    "people": 2
+  },
+  "entities/work-requests/routes/work/[token]/page.tsx": {
+    "people": 1
+  },
+  "kernel/audit/routine-config.ts": {
+    "people": 1
+  },
+  "kernel/identity/access-grantors.ts": {
+    "people": 1
+  }
+}

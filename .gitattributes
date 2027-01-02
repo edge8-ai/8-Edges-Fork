@@ -1,0 +1,2 @@
+# Git for Windows would rewrite this to CRLF, and bash cannot run that.
+.claude/hooks/*.sh text eol=lf
